@@ -520,6 +520,19 @@ def _build_session(meeting: dict, session: dict, is_race: bool) -> OSession:
     weather = sorted(_get("weather", session_key=sk), key=lambda w: w["date"])
     positions = _get("position", session_key=sk) if is_race else []
 
+    if is_race:
+        # The winner's cool-down lap can show up as an untimed lap after the
+        # chequered flag (Qatar 2026: ANT "lap 58" of 57), which made the last
+        # lap leaderless (winner N/A) and total_laps one too high. Nobody
+        # completes more laps than the winner, so cut at the race distance.
+        race_laps = max((r.get("number_of_laps") or 0
+                         for r in _get("session_result", session_key=sk)), default=0)
+        if race_laps:
+            extra = sum(1 for l in laps_raw if l["lap_number"] > race_laps)
+            if extra:
+                print(f"    [FIX] dropped {extra} lap row(s) after the chequered flag (race distance {race_laps})")
+            laps_raw = [l for l in laps_raw if l["lap_number"] <= race_laps]
+
     # Session-time origin. Only relative times are exported, so any fixed
     # reference works; use the earliest weather / race-control timestamp.
     firsts = [x[0]["date"] for x in (weather, rc) if x]
@@ -643,7 +656,11 @@ def _build_session(meeting: dict, session: dict, is_race: bool) -> OSession:
                 "_SessionKey": sk,
             })
 
-    event_date = _ts([session["date_start"]])[0] + pd.to_timedelta(session.get("gmt_offset") or "00:00:00")
+    # UTC date, not local: calendar.json (Jolpica), fetch_results and
+    # fetch_radio all match races on the UTC date, and the homepage calendar
+    # marks a round completed by exact date. Las Vegas starts 20:00 Saturday
+    # local = Sunday UTC, so the local date never matched.
+    event_date = _ts([session["date_start"]])[0]
     event = pd.Series({
         "EventName": meeting["meeting_name"],
         "EventDate": pd.Timestamp(event_date.date()),
