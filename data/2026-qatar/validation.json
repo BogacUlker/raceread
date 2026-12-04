@@ -1,0 +1,157 @@
+{
+  "race": "2026-qatar",
+  "confidence": 87.6,
+  "invariants": {
+    "vsc_drivers_checked": 22,
+    "vsc_violators": [
+      "BOR",
+      "LEC"
+    ],
+    "deploy_budget_violation_laps": 0,
+    "harvest_budget_violation_laps": 0,
+    "budget_total_laps": 1130,
+    "teammate_clip_corr": {
+      "Williams": 0.219,
+      "Aston Martin": 0.007,
+      "Mercedes": 0.25,
+      "Haas F1 Team": -0.024,
+      "Audi": 0.253,
+      "Cadillac": 0.152,
+      "Alpine": 0.156,
+      "Red Bull Racing": 0.487,
+      "Ferrari": 0.225,
+      "Racing Bulls": 0.332,
+      "McLaren": -0.071
+    }
+  },
+  "physics": {
+    "team_cda": {
+      "Alpine": 1.289,
+      "Aston Martin": 1.304,
+      "Audi": 1.339,
+      "Cadillac": 1.295,
+      "Ferrari": 1.31,
+      "Haas F1 Team": 1.273,
+      "McLaren": 1.288,
+      "Mercedes": 1.259,
+      "Racing Bulls": 1.249,
+      "Red Bull Racing": 1.36,
+      "Williams": 1.26
+    },
+    "median_contradiction_rate": 0.0101,
+    "median_deploy_precision": 0.997,
+    "median_deploy_recall": 0.13,
+    "per_driver": {
+      "ALB": {
+        "contradiction_rate": 0.01,
+        "deploy_physics_precision": 1.0,
+        "deploy_physics_recall": 0.113
+      },
+      "ALO": {
+        "contradiction_rate": 0.0082,
+        "deploy_physics_precision": 0.989,
+        "deploy_physics_recall": 0.153
+      },
+      "ANT": {
+        "contradiction_rate": 0.0183,
+        "deploy_physics_precision": 0.997,
+        "deploy_physics_recall": 0.098
+      },
+      "BEA": {
+        "contradiction_rate": 0.0079,
+        "deploy_physics_precision": 0.994,
+        "deploy_physics_recall": 0.145
+      },
+      "BOR": {
+        "contradiction_rate": 0.0183,
+        "deploy_physics_precision": 0.998,
+        "deploy_physics_recall": 0.138
+      },
+      "BOT": {
+        "contradiction_rate": 0.0126,
+        "deploy_physics_precision": 0.994,
+        "deploy_physics_recall": 0.116
+      },
+      "CAM": {
+        "contradiction_rate": 0.009,
+        "deploy_physics_precision": 0.996,
+        "deploy_physics_recall": 0.153
+      },
+      "COL": {
+        "contradiction_rate": 0.0241,
+        "deploy_physics_precision": 0.984,
+        "deploy_physics_recall": 0.083
+      },
+      "GAS": {
+        "contradiction_rate": 0.0145,
+        "deploy_physics_precision": 0.997,
+        "deploy_physics_recall": 0.098
+      },
+      "HAD": {
+        "contradiction_rate": 0.0102,
+        "deploy_physics_precision": 1.0,
+        "deploy_physics_recall": 0.096
+      },
+      "HAM": {
+        "contradiction_rate": 0.0123,
+        "deploy_physics_precision": 0.997,
+        "deploy_physics_recall": 0.117
+      },
+      "HUL": {
+        "contradiction_rate": 0.012,
+        "deploy_physics_precision": 1.0,
+        "deploy_physics_recall": 0.157
+      },
+      "LAW": {
+        "contradiction_rate": 0.0074,
+        "deploy_physics_precision": 1.0,
+        "deploy_physics_recall": 0.144
+      },
+      "LEC": {
+        "contradiction_rate": 0.0094,
+        "deploy_physics_precision": 0.991,
+        "deploy_physics_recall": 0.132
+      },
+      "LIN": {
+        "contradiction_rate": 0.0053,
+        "deploy_physics_precision": 1.0,
+        "deploy_physics_recall": 0.158
+      },
+      "NOR": {
+        "contradiction_rate": 0.0131,
+        "deploy_physics_precision": 1.0,
+        "deploy_physics_recall": 0.12
+      },
+      "PER": {
+        "contradiction_rate": 0.0123,
+        "deploy_physics_precision": 0.998,
+        "deploy_physics_recall": 0.149
+      },
+      "PIA": {
+        "contradiction_rate": 0.0098,
+        "deploy_physics_precision": 1.0,
+        "deploy_physics_recall": 0.13
+      },
+      "RUS": {
+        "contradiction_rate": 0.0202,
+        "deploy_physics_precision": 0.997,
+        "deploy_physics_recall": 0.092
+      },
+      "SAI": {
+        "contradiction_rate": 0.0078,
+        "deploy_physics_precision": 0.996,
+        "deploy_physics_recall": 0.083
+      },
+      "STR": {
+        "contradiction_rate": 0.0074,
+        "deploy_physics_precision": 0.995,
+        "deploy_physics_recall": 0.184
+      },
+      "VER": {
+        "contradiction_rate": 0.0063,
+        "deploy_physics_precision": 0.992,
+        "deploy_physics_recall": 0.13
+      }
+    }
+  }
+}

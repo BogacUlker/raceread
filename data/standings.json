@@ -1,29 +1,29 @@
 {
   "season": 2026,
-  "rounds_completed": 20,
+  "rounds_completed": 22,
   "drivers": [
     {
       "position": 1,
       "code": "ANT",
       "name": "Andrea Kimi Antonelli",
       "team": "Mercedes",
-      "points": 390.0,
-      "wins": 9
+      "points": 427.0,
+      "wins": 10
     },
     {
       "position": 2,
       "code": "VER",
       "name": "Max Verstappen",
       "team": "Red Bull Racing",
-      "points": 279.0,
-      "wins": 3
+      "points": 316.0,
+      "wins": 4
     },
     {
       "position": 3,
       "code": "RUS",
       "name": "George Russell",
       "team": "Mercedes",
-      "points": 262.0,
+      "points": 282.0,
       "wins": 3
     },
     {
@@ -31,31 +31,31 @@
       "code": "HAM",
       "name": "Lewis Hamilton",
       "team": "Ferrari",
-      "points": 261.0,
+      "points": 275.0,
       "wins": 1
     },
     {
       "position": 5,
-      "code": "LEC",
-      "name": "Charles Leclerc",
-      "team": "Ferrari",
-      "points": 249.0,
-      "wins": 1
-    },
-    {
-      "position": 6,
       "code": "NOR",
       "name": "Lando Norris",
       "team": "McLaren",
-      "points": 246.0,
+      "points": 274.0,
       "wins": 3
+    },
+    {
+      "position": 6,
+      "code": "LEC",
+      "name": "Charles Leclerc",
+      "team": "Ferrari",
+      "points": 256.0,
+      "wins": 1
     },
     {
       "position": 7,
       "code": "PIA",
       "name": "Oscar Piastri",
       "team": "McLaren",
-      "points": 152.0,
+      "points": 182.0,
       "wins": 0
     },
     {
@@ -63,7 +63,7 @@
       "code": "HAD",
       "name": "Isack Hadjar",
       "team": "Red Bull Racing",
-      "points": 122.0,
+      "points": 126.0,
       "wins": 0
     },
     {
@@ -71,7 +71,7 @@
       "code": "LAW",
       "name": "Liam Lawson",
       "team": "Racing Bulls",
-      "points": 89.0,
+      "points": 91.0,
       "wins": 0
     },
     {
@@ -79,7 +79,7 @@
       "code": "GAS",
       "name": "Pierre Gasly",
       "team": "Alpine",
-      "points": 42.0,
+      "points": 52.0,
       "wins": 0
     },
     {
@@ -95,7 +95,7 @@
       "code": "COL",
       "name": "Franco Colapinto",
       "team": "Alpine",
-      "points": 27.0,
+      "points": 35.0,
       "wins": 0
     },
     {
@@ -111,7 +111,7 @@
       "code": "BOR",
       "name": "Gabriel Bortoleto",
       "team": "Audi",
-      "points": 14.0,
+      "points": 15.0,
       "wins": 0
     },
     {
@@ -124,6 +124,14 @@
     },
     {
       "position": 16,
+      "code": "SAI",
+      "name": "Carlos Sainz",
+      "team": "Williams",
+      "points": 11.0,
+      "wins": 0
+    },
+    {
+      "position": 17,
       "code": "OCO",
       "name": "Esteban Ocon",
       "team": "Haas F1 Team",
@@ -131,18 +139,10 @@
       "wins": 0
     },
     {
-      "position": 17,
+      "position": 18,
       "code": "ALO",
       "name": "Fernando Alonso",
       "team": "Aston Martin",
-      "points": 7.0,
-      "wins": 0
-    },
-    {
-      "position": 18,
-      "code": "SAI",
-      "name": "Carlos Sainz",
-      "team": "Williams",
       "points": 7.0,
       "wins": 0
     },
@@ -207,37 +207,37 @@
     {
       "position": 1,
       "name": "Mercedes",
-      "points": 652.0,
-      "wins": 12
+      "points": 709.0,
+      "wins": 13
     },
     {
       "position": 2,
       "name": "Ferrari",
-      "points": 510.0,
+      "points": 531.0,
       "wins": 2
     },
     {
       "position": 3,
       "name": "Red Bull Racing",
-      "points": 415.0,
-      "wins": 3
+      "points": 456.0,
+      "wins": 4
     },
     {
       "position": 4,
       "name": "McLaren",
-      "points": 398.0,
+      "points": 456.0,
       "wins": 3
     },
     {
       "position": 5,
       "name": "Racing Bulls",
-      "points": 114.0,
+      "points": 116.0,
       "wins": 0
     },
     {
       "position": 6,
       "name": "Alpine",
-      "points": 69.0,
+      "points": 87.0,
       "wins": 0
     },
     {
@@ -249,13 +249,13 @@
     {
       "position": 8,
       "name": "Audi",
-      "points": 28.0,
+      "points": 29.0,
       "wins": 0
     },
     {
       "position": 9,
       "name": "Williams",
-      "points": 12.0,
+      "points": 16.0,
       "wins": 0
     },
     {
@@ -815,6 +815,66 @@
         "OCO": 7.0,
         "ALO": 7.0,
         "SAI": 7.0,
+        "ALB": 5.0,
+        "TSU": 1.0,
+        "HIR": 1.0,
+        "STR": 0.0,
+        "BOT": 0.0,
+        "PER": 0.0,
+        "CAM": 0.0
+      }
+    },
+    {
+      "round": 21,
+      "points": {
+        "ANT": 402.0,
+        "VER": 304.0,
+        "HAM": 267.0,
+        "RUS": 264.0,
+        "NOR": 264.0,
+        "LEC": 250.0,
+        "PIA": 167.0,
+        "HAD": 122.0,
+        "LAW": 89.0,
+        "GAS": 52.0,
+        "LIN": 38.0,
+        "COL": 35.0,
+        "BEA": 23.0,
+        "BOR": 14.0,
+        "HUL": 14.0,
+        "SAI": 11.0,
+        "OCO": 7.0,
+        "ALO": 7.0,
+        "ALB": 5.0,
+        "TSU": 1.0,
+        "HIR": 1.0,
+        "STR": 0.0,
+        "BOT": 0.0,
+        "PER": 0.0,
+        "CAM": 0.0
+      }
+    },
+    {
+      "round": 22,
+      "points": {
+        "ANT": 427.0,
+        "VER": 316.0,
+        "RUS": 282.0,
+        "HAM": 275.0,
+        "NOR": 274.0,
+        "LEC": 256.0,
+        "PIA": 182.0,
+        "HAD": 126.0,
+        "LAW": 91.0,
+        "GAS": 52.0,
+        "LIN": 38.0,
+        "COL": 35.0,
+        "BEA": 23.0,
+        "BOR": 15.0,
+        "HUL": 14.0,
+        "SAI": 11.0,
+        "OCO": 7.0,
+        "ALO": 7.0,
         "ALB": 5.0,
         "TSU": 1.0,
         "HIR": 1.0,
