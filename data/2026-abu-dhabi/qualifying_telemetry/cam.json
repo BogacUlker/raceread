@@ -1,0 +1,2008 @@
+{
+  "driver": "CAM",
+  "team": "Haas F1 Team",
+  "session": "Q1",
+  "lap_time_s": 86.458,
+  "samples": [
+    {
+      "dist": 0.0,
+      "speed": 239.1,
+      "time_s": 0.0,
+      "x": 667.6,
+      "y": 2092.1,
+      "throttle": 100.0,
+      "brake": false,
+      "gear": 6
+    },
+    {
+      "dist": 26.3,
+      "speed": 248.0,
+      "time_s": 0.4,
+      "x": 925.8,
+      "y": 2121.8,
+      "throttle": 100.0,
+      "brake": false,
+      "gear": 6
+    },
+    {
+      "dist": 52.5,
+      "speed": 253.7,
+      "time_s": 0.8,
+      "x": 1197.0,
+      "y": 2152.8,
+      "throttle": 100.0,
+      "brake": false,
+      "gear": 6
+    },
+    {
+      "dist": 78.8,
+      "speed": 257.9,
+      "time_s": 1.1,
+      "x": 1531.6,
+      "y": 2190.5,
+      "throttle": 100.0,
+      "brake": false,
+      "gear": 6
+    },
+    {
+      "dist": 105.0,
+      "speed": 260.2,
+      "time_s": 1.5,
+      "x": 1792.5,
+      "y": 2220.2,
+      "throttle": 100.0,
+      "brake": false,
+      "gear": 6
+    },
+    {
+      "dist": 131.3,
+      "speed": 263.0,
+      "time_s": 1.9,
+      "x": 2051.7,
+      "y": 2249.7,
+      "throttle": 100.0,
+      "brake": false,
+      "gear": 6
+    },
+    {
+      "dist": 157.5,
+      "speed": 265.6,
+      "time_s": 2.2,
+      "x": 2305.4,
+      "y": 2278.2,
+      "throttle": 100.0,
+      "brake": false,
+      "gear": 7
+    },
+    {
+      "dist": 183.8,
+      "speed": 268.0,
+      "time_s": 2.6,
+      "x": 2484.0,
+      "y": 2297.9,
+      "throttle": 100.0,
+      "brake": false,
+      "gear": 7
+    },
+    {
+      "dist": 210.0,
+      "speed": 270.0,
+      "time_s": 2.9,
+      "x": 2778.0,
+      "y": 2331.5,
+      "throttle": 100.0,
+      "brake": false,
+      "gear": 7
+    },
+    {
+      "dist": 236.3,
+      "speed": 271.8,
+      "time_s": 3.3,
+      "x": 3044.8,
+      "y": 2361.8,
+      "throttle": 100.0,
+      "brake": false,
+      "gear": 7
+    },
+    {
+      "dist": 262.5,
+      "speed": 273.7,
+      "time_s": 3.6,
+      "x": 3270.7,
+      "y": 2387.7,
+      "throttle": 100.0,
+      "brake": false,
+      "gear": 7
+    },
+    {
+      "dist": 288.8,
+      "speed": 251.0,
+      "time_s": 4.0,
+      "x": 3536.5,
+      "y": 2415.8,
+      "throttle": 0.0,
+      "brake": true,
+      "gear": 7
+    },
+    {
+      "dist": 315.0,
+      "speed": 210.4,
+      "time_s": 4.4,
+      "x": 3805.7,
+      "y": 2439.7,
+      "throttle": 0.0,
+      "brake": true,
+      "gear": 7
+    },
+    {
+      "dist": 341.3,
+      "speed": 178.1,
+      "time_s": 4.9,
+      "x": 4077.1,
+      "y": 2498.3,
+      "throttle": 0.0,
+      "brake": true,
+      "gear": 6
+    },
+    {
+      "dist": 367.5,
+      "speed": 161.2,
+      "time_s": 5.5,
+      "x": 4260.7,
+      "y": 2611.6,
+      "throttle": 0.0,
+      "brake": false,
+      "gear": 4
+    },
+    {
+      "dist": 393.8,
+      "speed": 152.2,
+      "time_s": 6.1,
+      "x": 4383.5,
+      "y": 2878.5,
+      "throttle": 49.0,
+      "brake": false,
+      "gear": 4
+    },
+    {
+      "dist": 420.0,
+      "speed": 156.9,
+      "time_s": 6.7,
+      "x": 4394.9,
+      "y": 3108.1,
+      "throttle": 72.0,
+      "brake": false,
+      "gear": 4
+    },
+    {
+      "dist": 446.3,
+      "speed": 175.0,
+      "time_s": 7.2,
+      "x": 4368.4,
+      "y": 3366.4,
+      "throttle": 73.8,
+      "brake": false,
+      "gear": 4
+    },
+    {
+      "dist": 472.5,
+      "speed": 194.5,
+      "time_s": 7.7,
+      "x": 4333.8,
+      "y": 3621.8,
+      "throttle": 100.0,
+      "brake": false,
+      "gear": 5
+    },
+    {
+      "dist": 498.8,
+      "speed": 215.4,
+      "time_s": 8.1,
+      "x": 4294.4,
+      "y": 3848.2,
+      "throttle": 100.0,
+      "brake": false,
+      "gear": 5
+    },
+    {
+      "dist": 525.0,
+      "speed": 228.4,
+      "time_s": 8.6,
+      "x": 4216.3,
+      "y": 4171.1,
+      "throttle": 100.0,
+      "brake": false,
+      "gear": 5
+    },
+    {
+      "dist": 551.3,
+      "speed": 238.7,
+      "time_s": 9.0,
+      "x": 4153.3,
+      "y": 4398.9,
+      "throttle": 100.0,
+      "brake": false,
+      "gear": 5
+    },
+    {
+      "dist": 577.5,
+      "speed": 245.9,
+      "time_s": 9.3,
+      "x": 4068.0,
+      "y": 4674.9,
+      "throttle": 100.0,
+      "brake": false,
+      "gear": 6
+    },
+    {
+      "dist": 603.8,
+      "speed": 254.1,
+      "time_s": 9.7,
+      "x": 3997.1,
+      "y": 4846.2,
+      "throttle": 100.0,
+      "brake": false,
+      "gear": 6
+    },
+    {
+      "dist": 630.0,
+      "speed": 255.8,
+      "time_s": 10.1,
+      "x": 3859.5,
+      "y": 5056.5,
+      "throttle": 100.0,
+      "brake": false,
+      "gear": 6
+    },
+    {
+      "dist": 656.3,
+      "speed": 257.7,
+      "time_s": 10.5,
+      "x": 3653.1,
+      "y": 5213.1,
+      "throttle": 100.0,
+      "brake": false,
+      "gear": 6
+    },
+    {
+      "dist": 682.5,
+      "speed": 261.8,
+      "time_s": 10.8,
+      "x": 3312.8,
+      "y": 5349.2,
+      "throttle": 100.0,
+      "brake": false,
+      "gear": 7
+    },
+    {
+      "dist": 708.8,
+      "speed": 263.5,
+      "time_s": 11.2,
+      "x": 3083.4,
+      "y": 5423.7,
+      "throttle": 100.0,
+      "brake": false,
+      "gear": 7
+    },
+    {
+      "dist": 735.0,
+      "speed": 266.5,
+      "time_s": 11.5,
+      "x": 2904.5,
+      "y": 5486.4,
+      "throttle": 100.0,
+      "brake": false,
+      "gear": 7
+    },
+    {
+      "dist": 761.3,
+      "speed": 266.0,
+      "time_s": 11.9,
+      "x": 2626.1,
+      "y": 5610.3,
+      "throttle": 100.0,
+      "brake": false,
+      "gear": 7
+    },
+    {
+      "dist": 787.5,
+      "speed": 266.1,
+      "time_s": 12.2,
+      "x": 2465.3,
+      "y": 5743.0,
+      "throttle": 100.0,
+      "brake": false,
+      "gear": 7
+    },
+    {
+      "dist": 813.8,
+      "speed": 266.9,
+      "time_s": 12.6,
+      "x": 2294.2,
+      "y": 5977.6,
+      "throttle": 100.0,
+      "brake": false,
+      "gear": 7
+    },
+    {
+      "dist": 840.0,
+      "speed": 266.1,
+      "time_s": 12.9,
+      "x": 2173.2,
+      "y": 6297.9,
+      "throttle": 100.0,
+      "brake": false,
+      "gear": 7
+    },
+    {
+      "dist": 866.3,
+      "speed": 266.8,
+      "time_s": 13.3,
+      "x": 2143.9,
+      "y": 6515.6,
+      "throttle": 100.0,
+      "brake": false,
+      "gear": 7
+    },
+    {
+      "dist": 892.5,
+      "speed": 267.0,
+      "time_s": 13.7,
+      "x": 2158.8,
+      "y": 6767.1,
+      "throttle": 100.0,
+      "brake": false,
+      "gear": 7
+    },
+    {
+      "dist": 918.8,
+      "speed": 268.0,
+      "time_s": 14.0,
+      "x": 2195.1,
+      "y": 7018.0,
+      "throttle": 100.0,
+      "brake": false,
+      "gear": 7
+    },
+    {
+      "dist": 945.0,
+      "speed": 268.3,
+      "time_s": 14.4,
+      "x": 2229.0,
+      "y": 7226.1,
+      "throttle": 100.0,
+      "brake": false,
+      "gear": 7
+    },
+    {
+      "dist": 971.3,
+      "speed": 270.6,
+      "time_s": 14.7,
+      "x": 2233.0,
+      "y": 7251.0,
+      "throttle": 100.0,
+      "brake": false,
+      "gear": 7
+    },
+    {
+      "dist": 997.5,
+      "speed": 274.9,
+      "time_s": 15.1,
+      "x": 2233.0,
+      "y": 7251.0,
+      "throttle": 100.0,
+      "brake": false,
+      "gear": 7
+    },
+    {
+      "dist": 1023.8,
+      "speed": 277.8,
+      "time_s": 15.4,
+      "x": 2233.0,
+      "y": 7251.0,
+      "throttle": 100.0,
+      "brake": false,
+      "gear": 7
+    },
+    {
+      "dist": 1050.0,
+      "speed": 278.3,
+      "time_s": 15.7,
+      "x": 2233.0,
+      "y": 7251.0,
+      "throttle": 100.0,
+      "brake": false,
+      "gear": 7
+    },
+    {
+      "dist": 1076.3,
+      "speed": 279.0,
+      "time_s": 16.1,
+      "x": 2233.0,
+      "y": 7251.0,
+      "throttle": 100.0,
+      "brake": false,
+      "gear": 7
+    },
+    {
+      "dist": 1102.5,
+      "speed": 279.7,
+      "time_s": 16.4,
+      "x": 2233.0,
+      "y": 7251.0,
+      "throttle": 100.0,
+      "brake": false,
+      "gear": 7
+    },
+    {
+      "dist": 1128.8,
+      "speed": 280.0,
+      "time_s": 16.8,
+      "x": 2233.0,
+      "y": 7251.0,
+      "throttle": 100.0,
+      "brake": false,
+      "gear": 7
+    },
+    {
+      "dist": 1155.0,
+      "speed": 281.0,
+      "time_s": 17.1,
+      "x": 2233.0,
+      "y": 7251.0,
+      "throttle": 100.0,
+      "brake": false,
+      "gear": 7
+    },
+    {
+      "dist": 1181.3,
+      "speed": 282.0,
+      "time_s": 17.4,
+      "x": 2233.0,
+      "y": 7251.0,
+      "throttle": 100.0,
+      "brake": false,
+      "gear": 7
+    },
+    {
+      "dist": 1207.5,
+      "speed": 282.5,
+      "time_s": 17.8,
+      "x": 2233.0,
+      "y": 7251.0,
+      "throttle": 100.0,
+      "brake": false,
+      "gear": 7
+    },
+    {
+      "dist": 1233.8,
+      "speed": 283.4,
+      "time_s": 18.1,
+      "x": 2233.0,
+      "y": 7251.0,
+      "throttle": 100.0,
+      "brake": false,
+      "gear": 7
+    },
+    {
+      "dist": 1260.0,
+      "speed": 282.2,
+      "time_s": 18.4,
+      "x": 2233.0,
+      "y": 7251.0,
+      "throttle": 100.0,
+      "brake": false,
+      "gear": 7
+    },
+    {
+      "dist": 1286.3,
+      "speed": 278.2,
+      "time_s": 18.8,
+      "x": 2233.0,
+      "y": 7251.0,
+      "throttle": 100.0,
+      "brake": false,
+      "gear": 7
+    },
+    {
+      "dist": 1312.5,
+      "speed": 243.8,
+      "time_s": 19.1,
+      "x": 2233.0,
+      "y": 7251.0,
+      "throttle": 0.0,
+      "brake": true,
+      "gear": 7
+    },
+    {
+      "dist": 1338.8,
+      "speed": 186.5,
+      "time_s": 19.6,
+      "x": 2233.0,
+      "y": 7251.0,
+      "throttle": 0.0,
+      "brake": true,
+      "gear": 7
+    },
+    {
+      "dist": 1365.0,
+      "speed": 138.8,
+      "time_s": 20.2,
+      "x": 2233.0,
+      "y": 7251.0,
+      "throttle": 0.0,
+      "brake": true,
+      "gear": 7
+    },
+    {
+      "dist": 1391.3,
+      "speed": 113.0,
+      "time_s": 21.0,
+      "x": 2233.0,
+      "y": 7251.0,
+      "throttle": 0.0,
+      "brake": true,
+      "gear": 2
+    },
+    {
+      "dist": 1417.5,
+      "speed": 101.0,
+      "time_s": 21.9,
+      "x": 2233.0,
+      "y": 7251.0,
+      "throttle": 12.8,
+      "brake": false,
+      "gear": 2
+    },
+    {
+      "dist": 1443.8,
+      "speed": 106.7,
+      "time_s": 22.8,
+      "x": 2233.0,
+      "y": 7251.0,
+      "throttle": 55.0,
+      "brake": false,
+      "gear": 2
+    },
+    {
+      "dist": 1470.0,
+      "speed": 131.0,
+      "time_s": 23.6,
+      "x": 2233.0,
+      "y": 7251.0,
+      "throttle": 75.6,
+      "brake": false,
+      "gear": 2
+    },
+    {
+      "dist": 1496.3,
+      "speed": 159.7,
+      "time_s": 24.3,
+      "x": 2233.0,
+      "y": 7251.0,
+      "throttle": 89.2,
+      "brake": false,
+      "gear": 3
+    },
+    {
+      "dist": 1522.5,
+      "speed": 187.9,
+      "time_s": 24.8,
+      "x": 2233.0,
+      "y": 7251.0,
+      "throttle": 100.0,
+      "brake": false,
+      "gear": 4
+    },
+    {
+      "dist": 1548.8,
+      "speed": 204.9,
+      "time_s": 25.3,
+      "x": 2233.0,
+      "y": 7251.0,
+      "throttle": 100.0,
+      "brake": false,
+      "gear": 5
+    },
+    {
+      "dist": 1575.0,
+      "speed": 223.8,
+      "time_s": 25.7,
+      "x": 2233.0,
+      "y": 7251.0,
+      "throttle": 100.0,
+      "brake": false,
+      "gear": 5
+    },
+    {
+      "dist": 1601.3,
+      "speed": 237.2,
+      "time_s": 26.1,
+      "x": 2233.0,
+      "y": 7251.0,
+      "throttle": 100.0,
+      "brake": false,
+      "gear": 5
+    },
+    {
+      "dist": 1627.5,
+      "speed": 247.4,
+      "time_s": 26.5,
+      "x": 2233.0,
+      "y": 7251.0,
+      "throttle": 100.0,
+      "brake": false,
+      "gear": 6
+    },
+    {
+      "dist": 1653.8,
+      "speed": 257.8,
+      "time_s": 26.9,
+      "x": 2233.0,
+      "y": 7251.0,
+      "throttle": 100.0,
+      "brake": false,
+      "gear": 6
+    },
+    {
+      "dist": 1680.0,
+      "speed": 269.5,
+      "time_s": 27.2,
+      "x": 2233.0,
+      "y": 7251.0,
+      "throttle": 100.0,
+      "brake": false,
+      "gear": 6
+    },
+    {
+      "dist": 1706.3,
+      "speed": 277.9,
+      "time_s": 27.5,
+      "x": 2233.0,
+      "y": 7251.0,
+      "throttle": 100.0,
+      "brake": false,
+      "gear": 7
+    },
+    {
+      "dist": 1732.5,
+      "speed": 284.6,
+      "time_s": 27.9,
+      "x": 2233.0,
+      "y": 7251.0,
+      "throttle": 100.0,
+      "brake": false,
+      "gear": 7
+    },
+    {
+      "dist": 1758.8,
+      "speed": 289.6,
+      "time_s": 28.2,
+      "x": 2233.0,
+      "y": 7251.0,
+      "throttle": 100.0,
+      "brake": false,
+      "gear": 7
+    },
+    {
+      "dist": 1785.1,
+      "speed": 295.5,
+      "time_s": 28.5,
+      "x": 2233.0,
+      "y": 7251.0,
+      "throttle": 100.0,
+      "brake": false,
+      "gear": 7
+    },
+    {
+      "dist": 1811.3,
+      "speed": 301.8,
+      "time_s": 28.8,
+      "x": 2233.0,
+      "y": 7251.0,
+      "throttle": 100.0,
+      "brake": false,
+      "gear": 7
+    },
+    {
+      "dist": 1837.6,
+      "speed": 306.7,
+      "time_s": 29.2,
+      "x": 1409.4,
+      "y": 7500.5,
+      "throttle": 100.0,
+      "brake": false,
+      "gear": 8
+    },
+    {
+      "dist": 1863.8,
+      "speed": 309.8,
+      "time_s": 29.5,
+      "x": 150.1,
+      "y": 7704.9,
+      "throttle": 100.0,
+      "brake": false,
+      "gear": 8
+    },
+    {
+      "dist": 1890.1,
+      "speed": 312.6,
+      "time_s": 29.8,
+      "x": 74.7,
+      "y": 7488.7,
+      "throttle": 100.0,
+      "brake": false,
+      "gear": 8
+    },
+    {
+      "dist": 1916.3,
+      "speed": 315.0,
+      "time_s": 30.1,
+      "x": -1.4,
+      "y": 7270.4,
+      "throttle": 100.0,
+      "brake": false,
+      "gear": 8
+    },
+    {
+      "dist": 1942.6,
+      "speed": 317.2,
+      "time_s": 30.4,
+      "x": -87.2,
+      "y": 7023.5,
+      "throttle": 100.0,
+      "brake": false,
+      "gear": 8
+    },
+    {
+      "dist": 1968.8,
+      "speed": 318.0,
+      "time_s": 30.7,
+      "x": -173.7,
+      "y": 6775.5,
+      "throttle": 100.0,
+      "brake": false,
+      "gear": 8
+    },
+    {
+      "dist": 1995.1,
+      "speed": 319.0,
+      "time_s": 31.0,
+      "x": -260.3,
+      "y": 6527.5,
+      "throttle": 100.0,
+      "brake": false,
+      "gear": 8
+    },
+    {
+      "dist": 2021.3,
+      "speed": 319.6,
+      "time_s": 31.2,
+      "x": -347.2,
+      "y": 6280.0,
+      "throttle": 100.0,
+      "brake": false,
+      "gear": 8
+    },
+    {
+      "dist": 2047.6,
+      "speed": 319.2,
+      "time_s": 31.5,
+      "x": -434.0,
+      "y": 6032.8,
+      "throttle": 100.0,
+      "brake": false,
+      "gear": 8
+    },
+    {
+      "dist": 2073.8,
+      "speed": 317.9,
+      "time_s": 31.8,
+      "x": -520.6,
+      "y": 5783.3,
+      "throttle": 100.0,
+      "brake": false,
+      "gear": 8
+    },
+    {
+      "dist": 2100.1,
+      "speed": 316.5,
+      "time_s": 32.1,
+      "x": -622.4,
+      "y": 5493.1,
+      "throttle": 100.0,
+      "brake": false,
+      "gear": 8
+    },
+    {
+      "dist": 2126.3,
+      "speed": 315.4,
+      "time_s": 32.4,
+      "x": -720.5,
+      "y": 5212.5,
+      "throttle": 100.0,
+      "brake": false,
+      "gear": 8
+    },
+    {
+      "dist": 2152.6,
+      "speed": 315.0,
+      "time_s": 32.7,
+      "x": -786.3,
+      "y": 5024.4,
+      "throttle": 100.0,
+      "brake": false,
+      "gear": 8
+    },
+    {
+      "dist": 2178.8,
+      "speed": 313.8,
+      "time_s": 33.0,
+      "x": -870.6,
+      "y": 4783.2,
+      "throttle": 100.0,
+      "brake": false,
+      "gear": 8
+    },
+    {
+      "dist": 2205.1,
+      "speed": 313.1,
+      "time_s": 33.3,
+      "x": -957.5,
+      "y": 4536.0,
+      "throttle": 100.0,
+      "brake": false,
+      "gear": 8
+    },
+    {
+      "dist": 2231.3,
+      "speed": 311.6,
+      "time_s": 33.6,
+      "x": -1043.7,
+      "y": 4287.8,
+      "throttle": 100.0,
+      "brake": false,
+      "gear": 8
+    },
+    {
+      "dist": 2257.6,
+      "speed": 310.8,
+      "time_s": 33.9,
+      "x": -1130.4,
+      "y": 4040.2,
+      "throttle": 100.0,
+      "brake": false,
+      "gear": 8
+    },
+    {
+      "dist": 2283.8,
+      "speed": 310.0,
+      "time_s": 34.3,
+      "x": -1234.5,
+      "y": 3747.0,
+      "throttle": 100.0,
+      "brake": false,
+      "gear": 8
+    },
+    {
+      "dist": 2310.1,
+      "speed": 310.0,
+      "time_s": 34.6,
+      "x": -1323.1,
+      "y": 3501.8,
+      "throttle": 100.0,
+      "brake": false,
+      "gear": 8
+    },
+    {
+      "dist": 2336.3,
+      "speed": 309.0,
+      "time_s": 34.9,
+      "x": -1401.4,
+      "y": 3287.3,
+      "throttle": 100.0,
+      "brake": false,
+      "gear": 8
+    },
+    {
+      "dist": 2362.6,
+      "speed": 309.0,
+      "time_s": 35.2,
+      "x": -1492.5,
+      "y": 3035.8,
+      "throttle": 100.0,
+      "brake": false,
+      "gear": 8
+    },
+    {
+      "dist": 2388.8,
+      "speed": 308.1,
+      "time_s": 35.5,
+      "x": -1576.4,
+      "y": 2804.5,
+      "throttle": 100.0,
+      "brake": false,
+      "gear": 8
+    },
+    {
+      "dist": 2415.1,
+      "speed": 307.7,
+      "time_s": 35.8,
+      "x": -1667.6,
+      "y": 2554.0,
+      "throttle": 100.0,
+      "brake": false,
+      "gear": 8
+    },
+    {
+      "dist": 2441.3,
+      "speed": 305.1,
+      "time_s": 36.1,
+      "x": -1762.2,
+      "y": 2298.3,
+      "throttle": 100.0,
+      "brake": false,
+      "gear": 8
+    },
+    {
+      "dist": 2467.6,
+      "speed": 301.6,
+      "time_s": 36.4,
+      "x": -1888.1,
+      "y": 1966.4,
+      "throttle": 100.0,
+      "brake": false,
+      "gear": 8
+    },
+    {
+      "dist": 2493.8,
+      "speed": 296.4,
+      "time_s": 36.7,
+      "x": -1950.8,
+      "y": 1795.5,
+      "throttle": 0.0,
+      "brake": true,
+      "gear": 8
+    },
+    {
+      "dist": 2520.1,
+      "speed": 254.0,
+      "time_s": 37.1,
+      "x": -2029.9,
+      "y": 1566.5,
+      "throttle": 0.0,
+      "brake": true,
+      "gear": 8
+    },
+    {
+      "dist": 2546.3,
+      "speed": 189.6,
+      "time_s": 37.5,
+      "x": -2113.5,
+      "y": 1310.9,
+      "throttle": 0.0,
+      "brake": true,
+      "gear": 8
+    },
+    {
+      "dist": 2572.6,
+      "speed": 131.7,
+      "time_s": 38.2,
+      "x": -2180.5,
+      "y": 1040.1,
+      "throttle": 0.0,
+      "brake": true,
+      "gear": 8
+    },
+    {
+      "dist": 2598.8,
+      "speed": 85.5,
+      "time_s": 39.1,
+      "x": -2189.3,
+      "y": 782.3,
+      "throttle": 0.0,
+      "brake": true,
+      "gear": 2
+    },
+    {
+      "dist": 2625.1,
+      "speed": 67.8,
+      "time_s": 40.4,
+      "x": -2062.4,
+      "y": 575.1,
+      "throttle": 30.0,
+      "brake": false,
+      "gear": 1
+    },
+    {
+      "dist": 2651.3,
+      "speed": 101.2,
+      "time_s": 41.5,
+      "x": -1792.8,
+      "y": 605.2,
+      "throttle": 65.0,
+      "brake": false,
+      "gear": 2
+    },
+    {
+      "dist": 2677.6,
+      "speed": 100.6,
+      "time_s": 42.4,
+      "x": -1571.8,
+      "y": 556.9,
+      "throttle": 32.0,
+      "brake": false,
+      "gear": 2
+    },
+    {
+      "dist": 2703.8,
+      "speed": 113.6,
+      "time_s": 43.3,
+      "x": -1445.8,
+      "y": 332.4,
+      "throttle": 76.0,
+      "brake": false,
+      "gear": 2
+    },
+    {
+      "dist": 2730.1,
+      "speed": 145.8,
+      "time_s": 44.0,
+      "x": -1376.8,
+      "y": 80.1,
+      "throttle": 83.1,
+      "brake": false,
+      "gear": 3
+    },
+    {
+      "dist": 2756.3,
+      "speed": 175.2,
+      "time_s": 44.6,
+      "x": -1320.4,
+      "y": -149.5,
+      "throttle": 100.0,
+      "brake": false,
+      "gear": 4
+    },
+    {
+      "dist": 2782.6,
+      "speed": 196.1,
+      "time_s": 45.1,
+      "x": -1251.0,
+      "y": -399.1,
+      "throttle": 100.0,
+      "brake": false,
+      "gear": 4
+    },
+    {
+      "dist": 2808.8,
+      "speed": 215.1,
+      "time_s": 45.5,
+      "x": -1147.5,
+      "y": -676.8,
+      "throttle": 100.0,
+      "brake": false,
+      "gear": 5
+    },
+    {
+      "dist": 2835.1,
+      "speed": 231.3,
+      "time_s": 46.0,
+      "x": -1046.2,
+      "y": -894.6,
+      "throttle": 100.0,
+      "brake": false,
+      "gear": 5
+    },
+    {
+      "dist": 2861.3,
+      "speed": 242.2,
+      "time_s": 46.3,
+      "x": -918.4,
+      "y": -1115.5,
+      "throttle": 100.0,
+      "brake": false,
+      "gear": 6
+    },
+    {
+      "dist": 2887.6,
+      "speed": 252.5,
+      "time_s": 46.7,
+      "x": -773.0,
+      "y": -1329.8,
+      "throttle": 100.0,
+      "brake": false,
+      "gear": 6
+    },
+    {
+      "dist": 2913.8,
+      "speed": 262.3,
+      "time_s": 47.1,
+      "x": -581.2,
+      "y": -1566.6,
+      "throttle": 100.0,
+      "brake": false,
+      "gear": 6
+    },
+    {
+      "dist": 2940.1,
+      "speed": 269.8,
+      "time_s": 47.4,
+      "x": -429.2,
+      "y": -1736.0,
+      "throttle": 100.0,
+      "brake": false,
+      "gear": 7
+    },
+    {
+      "dist": 2966.3,
+      "speed": 277.2,
+      "time_s": 47.8,
+      "x": -250.2,
+      "y": -1907.4,
+      "throttle": 100.0,
+      "brake": false,
+      "gear": 7
+    },
+    {
+      "dist": 2992.6,
+      "speed": 284.9,
+      "time_s": 48.1,
+      "x": -53.2,
+      "y": -2080.7,
+      "throttle": 100.0,
+      "brake": false,
+      "gear": 7
+    },
+    {
+      "dist": 3018.8,
+      "speed": 290.1,
+      "time_s": 48.4,
+      "x": 146.0,
+      "y": -2249.3,
+      "throttle": 100.0,
+      "brake": false,
+      "gear": 7
+    },
+    {
+      "dist": 3045.1,
+      "speed": 293.8,
+      "time_s": 48.8,
+      "x": 346.3,
+      "y": -2418.0,
+      "throttle": 100.0,
+      "brake": false,
+      "gear": 7
+    },
+    {
+      "dist": 3071.3,
+      "speed": 298.5,
+      "time_s": 49.1,
+      "x": 565.8,
+      "y": -2603.7,
+      "throttle": 100.0,
+      "brake": false,
+      "gear": 7
+    },
+    {
+      "dist": 3097.6,
+      "speed": 300.7,
+      "time_s": 49.4,
+      "x": 778.7,
+      "y": -2783.2,
+      "throttle": 100.0,
+      "brake": false,
+      "gear": 8
+    },
+    {
+      "dist": 3123.8,
+      "speed": 303.3,
+      "time_s": 49.7,
+      "x": 965.7,
+      "y": -2941.3,
+      "throttle": 100.0,
+      "brake": false,
+      "gear": 8
+    },
+    {
+      "dist": 3150.1,
+      "speed": 305.1,
+      "time_s": 50.0,
+      "x": 1183.1,
+      "y": -3125.3,
+      "throttle": 100.0,
+      "brake": false,
+      "gear": 8
+    },
+    {
+      "dist": 3176.3,
+      "speed": 306.0,
+      "time_s": 50.3,
+      "x": 1346.6,
+      "y": -3263.1,
+      "throttle": 100.0,
+      "brake": false,
+      "gear": 8
+    },
+    {
+      "dist": 3202.6,
+      "speed": 306.0,
+      "time_s": 50.6,
+      "x": 1547.3,
+      "y": -3432.0,
+      "throttle": 100.0,
+      "brake": false,
+      "gear": 8
+    },
+    {
+      "dist": 3228.8,
+      "speed": 306.0,
+      "time_s": 50.9,
+      "x": 1808.3,
+      "y": -3648.7,
+      "throttle": 100.0,
+      "brake": false,
+      "gear": 8
+    },
+    {
+      "dist": 3255.1,
+      "speed": 305.6,
+      "time_s": 51.3,
+      "x": 2016.4,
+      "y": -3817.9,
+      "throttle": 100.0,
+      "brake": false,
+      "gear": 8
+    },
+    {
+      "dist": 3281.3,
+      "speed": 305.0,
+      "time_s": 51.6,
+      "x": 2179.0,
+      "y": -3941.3,
+      "throttle": 100.0,
+      "brake": false,
+      "gear": 8
+    },
+    {
+      "dist": 3307.6,
+      "speed": 305.0,
+      "time_s": 51.9,
+      "x": 2391.9,
+      "y": -4094.7,
+      "throttle": 100.0,
+      "brake": false,
+      "gear": 8
+    },
+    {
+      "dist": 3333.8,
+      "speed": 304.2,
+      "time_s": 52.2,
+      "x": 2613.8,
+      "y": -4242.2,
+      "throttle": 100.0,
+      "brake": false,
+      "gear": 8
+    },
+    {
+      "dist": 3360.1,
+      "speed": 304.0,
+      "time_s": 52.5,
+      "x": 2836.5,
+      "y": -4381.4,
+      "throttle": 100.0,
+      "brake": false,
+      "gear": 8
+    },
+    {
+      "dist": 3386.3,
+      "speed": 304.0,
+      "time_s": 52.8,
+      "x": 3061.0,
+      "y": -4510.3,
+      "throttle": 100.0,
+      "brake": false,
+      "gear": 8
+    },
+    {
+      "dist": 3412.6,
+      "speed": 304.0,
+      "time_s": 53.1,
+      "x": 3342.1,
+      "y": -4649.7,
+      "throttle": 100.0,
+      "brake": false,
+      "gear": 8
+    },
+    {
+      "dist": 3438.8,
+      "speed": 304.0,
+      "time_s": 53.4,
+      "x": 3549.9,
+      "y": -4743.8,
+      "throttle": 100.0,
+      "brake": false,
+      "gear": 8
+    },
+    {
+      "dist": 3465.1,
+      "speed": 304.0,
+      "time_s": 53.7,
+      "x": 3781.8,
+      "y": -4846.8,
+      "throttle": 100.0,
+      "brake": false,
+      "gear": 8
+    },
+    {
+      "dist": 3491.4,
+      "speed": 303.2,
+      "time_s": 54.1,
+      "x": 4097.9,
+      "y": -4981.3,
+      "throttle": 100.0,
+      "brake": false,
+      "gear": 8
+    },
+    {
+      "dist": 3517.6,
+      "speed": 303.0,
+      "time_s": 54.4,
+      "x": 4276.9,
+      "y": -5052.6,
+      "throttle": 81.7,
+      "brake": false,
+      "gear": 8
+    },
+    {
+      "dist": 3543.9,
+      "speed": 274.2,
+      "time_s": 54.7,
+      "x": 4524.9,
+      "y": -5149.2,
+      "throttle": 0.0,
+      "brake": true,
+      "gear": 8
+    },
+    {
+      "dist": 3570.1,
+      "speed": 237.3,
+      "time_s": 55.1,
+      "x": 4773.3,
+      "y": -5247.4,
+      "throttle": 0.0,
+      "brake": true,
+      "gear": 8
+    },
+    {
+      "dist": 3596.4,
+      "speed": 202.9,
+      "time_s": 55.5,
+      "x": 5020.0,
+      "y": -5327.5,
+      "throttle": 0.0,
+      "brake": true,
+      "gear": 8
+    },
+    {
+      "dist": 3622.6,
+      "speed": 181.2,
+      "time_s": 56.0,
+      "x": 5273.0,
+      "y": -5330.5,
+      "throttle": 0.0,
+      "brake": true,
+      "gear": 5
+    },
+    {
+      "dist": 3648.9,
+      "speed": 168.3,
+      "time_s": 56.6,
+      "x": 5515.6,
+      "y": -5225.1,
+      "throttle": 7.5,
+      "brake": false,
+      "gear": 4
+    },
+    {
+      "dist": 3675.1,
+      "speed": 161.5,
+      "time_s": 57.2,
+      "x": 5706.5,
+      "y": -5031.9,
+      "throttle": 51.2,
+      "brake": false,
+      "gear": 4
+    },
+    {
+      "dist": 3701.4,
+      "speed": 163.0,
+      "time_s": 57.7,
+      "x": 5793.8,
+      "y": -4775.3,
+      "throttle": 59.0,
+      "brake": false,
+      "gear": 4
+    },
+    {
+      "dist": 3727.6,
+      "speed": 172.2,
+      "time_s": 58.3,
+      "x": 5765.8,
+      "y": -4515.1,
+      "throttle": 72.0,
+      "brake": false,
+      "gear": 4
+    },
+    {
+      "dist": 3753.9,
+      "speed": 184.2,
+      "time_s": 58.8,
+      "x": 5659.1,
+      "y": -4257.7,
+      "throttle": 80.0,
+      "brake": false,
+      "gear": 4
+    },
+    {
+      "dist": 3780.1,
+      "speed": 194.3,
+      "time_s": 59.3,
+      "x": 5495.3,
+      "y": -4037.8,
+      "throttle": 85.0,
+      "brake": false,
+      "gear": 5
+    },
+    {
+      "dist": 3806.4,
+      "speed": 211.0,
+      "time_s": 59.8,
+      "x": 5308.4,
+      "y": -3887.6,
+      "throttle": 100.0,
+      "brake": false,
+      "gear": 5
+    },
+    {
+      "dist": 3832.6,
+      "speed": 222.7,
+      "time_s": 60.2,
+      "x": 5081.6,
+      "y": -3817.4,
+      "throttle": 100.0,
+      "brake": false,
+      "gear": 5
+    },
+    {
+      "dist": 3858.9,
+      "speed": 231.7,
+      "time_s": 60.6,
+      "x": 4760.6,
+      "y": -3781.1,
+      "throttle": 100.0,
+      "brake": false,
+      "gear": 5
+    },
+    {
+      "dist": 3885.1,
+      "speed": 243.6,
+      "time_s": 61.0,
+      "x": 4492.5,
+      "y": -3733.4,
+      "throttle": 100.0,
+      "brake": false,
+      "gear": 6
+    },
+    {
+      "dist": 3911.4,
+      "speed": 251.6,
+      "time_s": 61.4,
+      "x": 4177.5,
+      "y": -3692.4,
+      "throttle": 100.0,
+      "brake": false,
+      "gear": 6
+    },
+    {
+      "dist": 3937.6,
+      "speed": 256.4,
+      "time_s": 61.8,
+      "x": 3973.4,
+      "y": -3675.3,
+      "throttle": 100.0,
+      "brake": false,
+      "gear": 6
+    },
+    {
+      "dist": 3963.9,
+      "speed": 261.1,
+      "time_s": 62.1,
+      "x": 3712.4,
+      "y": -3655.1,
+      "throttle": 100.0,
+      "brake": false,
+      "gear": 6
+    },
+    {
+      "dist": 3990.1,
+      "speed": 264.5,
+      "time_s": 62.5,
+      "x": 3350.2,
+      "y": -3626.8,
+      "throttle": 100.0,
+      "brake": false,
+      "gear": 6
+    },
+    {
+      "dist": 4016.4,
+      "speed": 266.7,
+      "time_s": 62.8,
+      "x": 3189.9,
+      "y": -3611.0,
+      "throttle": 100.0,
+      "brake": false,
+      "gear": 7
+    },
+    {
+      "dist": 4042.6,
+      "speed": 268.0,
+      "time_s": 63.2,
+      "x": 2935.6,
+      "y": -3566.2,
+      "throttle": 100.0,
+      "brake": false,
+      "gear": 7
+    },
+    {
+      "dist": 4068.9,
+      "speed": 268.0,
+      "time_s": 63.5,
+      "x": 2631.8,
+      "y": -3437.7,
+      "throttle": 100.0,
+      "brake": false,
+      "gear": 7
+    },
+    {
+      "dist": 4095.1,
+      "speed": 268.0,
+      "time_s": 63.9,
+      "x": 2453.2,
+      "y": -3336.8,
+      "throttle": 100.0,
+      "brake": false,
+      "gear": 7
+    },
+    {
+      "dist": 4121.4,
+      "speed": 267.3,
+      "time_s": 64.2,
+      "x": 2197.3,
+      "y": -3161.3,
+      "throttle": 100.0,
+      "brake": false,
+      "gear": 7
+    },
+    {
+      "dist": 4147.6,
+      "speed": 264.9,
+      "time_s": 64.6,
+      "x": 1974.4,
+      "y": -2976.8,
+      "throttle": 100.0,
+      "brake": false,
+      "gear": 7
+    },
+    {
+      "dist": 4173.9,
+      "speed": 262.8,
+      "time_s": 65.0,
+      "x": 1823.1,
+      "y": -2797.7,
+      "throttle": 100.0,
+      "brake": false,
+      "gear": 7
+    },
+    {
+      "dist": 4200.1,
+      "speed": 258.2,
+      "time_s": 65.3,
+      "x": 1730.7,
+      "y": -2626.7,
+      "throttle": 82.5,
+      "brake": false,
+      "gear": 7
+    },
+    {
+      "dist": 4226.4,
+      "speed": 234.6,
+      "time_s": 65.7,
+      "x": 1645.6,
+      "y": -2368.0,
+      "throttle": 0.0,
+      "brake": true,
+      "gear": 7
+    },
+    {
+      "dist": 4252.6,
+      "speed": 187.1,
+      "time_s": 66.2,
+      "x": 1594.1,
+      "y": -2104.3,
+      "throttle": 0.0,
+      "brake": true,
+      "gear": 7
+    },
+    {
+      "dist": 4278.9,
+      "speed": 134.7,
+      "time_s": 66.8,
+      "x": 1577.8,
+      "y": -1808.8,
+      "throttle": 0.0,
+      "brake": true,
+      "gear": 6
+    },
+    {
+      "dist": 4305.1,
+      "speed": 112.6,
+      "time_s": 67.6,
+      "x": 1614.7,
+      "y": -1572.2,
+      "throttle": 0.0,
+      "brake": false,
+      "gear": 2
+    },
+    {
+      "dist": 4331.4,
+      "speed": 105.8,
+      "time_s": 68.5,
+      "x": 1784.7,
+      "y": -1417.5,
+      "throttle": 37.0,
+      "brake": false,
+      "gear": 2
+    },
+    {
+      "dist": 4357.6,
+      "speed": 124.2,
+      "time_s": 69.3,
+      "x": 2045.8,
+      "y": -1403.3,
+      "throttle": 72.1,
+      "brake": false,
+      "gear": 2
+    },
+    {
+      "dist": 4383.9,
+      "speed": 144.7,
+      "time_s": 70.0,
+      "x": 2339.1,
+      "y": -1404.7,
+      "throttle": 37.9,
+      "brake": false,
+      "gear": 3
+    },
+    {
+      "dist": 4410.1,
+      "speed": 139.6,
+      "time_s": 70.6,
+      "x": 2546.8,
+      "y": -1285.9,
+      "throttle": 4.0,
+      "brake": false,
+      "gear": 3
+    },
+    {
+      "dist": 4436.4,
+      "speed": 136.0,
+      "time_s": 71.3,
+      "x": 2718.5,
+      "y": -1066.8,
+      "throttle": 47.0,
+      "brake": false,
+      "gear": 3
+    },
+    {
+      "dist": 4462.6,
+      "speed": 147.5,
+      "time_s": 72.0,
+      "x": 2767.8,
+      "y": -849.6,
+      "throttle": 62.8,
+      "brake": false,
+      "gear": 3
+    },
+    {
+      "dist": 4488.9,
+      "speed": 148.9,
+      "time_s": 72.6,
+      "x": 2775.1,
+      "y": -588.3,
+      "throttle": 21.9,
+      "brake": false,
+      "gear": 3
+    },
+    {
+      "dist": 4515.1,
+      "speed": 142.4,
+      "time_s": 73.3,
+      "x": 2702.0,
+      "y": -322.2,
+      "throttle": 17.4,
+      "brake": false,
+      "gear": 3
+    },
+    {
+      "dist": 4541.4,
+      "speed": 141.6,
+      "time_s": 74.0,
+      "x": 2519.9,
+      "y": -132.9,
+      "throttle": 64.0,
+      "brake": false,
+      "gear": 3
+    },
+    {
+      "dist": 4567.6,
+      "speed": 158.3,
+      "time_s": 74.6,
+      "x": 2284.1,
+      "y": -26.8,
+      "throttle": 81.0,
+      "brake": false,
+      "gear": 3
+    },
+    {
+      "dist": 4593.9,
+      "speed": 179.9,
+      "time_s": 75.1,
+      "x": 2032.3,
+      "y": -10.6,
+      "throttle": 90.4,
+      "brake": false,
+      "gear": 4
+    },
+    {
+      "dist": 4620.1,
+      "speed": 199.9,
+      "time_s": 75.6,
+      "x": 1757.6,
+      "y": -46.0,
+      "throttle": 100.0,
+      "brake": false,
+      "gear": 4
+    },
+    {
+      "dist": 4646.4,
+      "speed": 216.2,
+      "time_s": 76.1,
+      "x": 1435.6,
+      "y": -92.3,
+      "throttle": 100.0,
+      "brake": false,
+      "gear": 5
+    },
+    {
+      "dist": 4672.6,
+      "speed": 226.6,
+      "time_s": 76.5,
+      "x": 1174.8,
+      "y": -125.9,
+      "throttle": 100.0,
+      "brake": false,
+      "gear": 5
+    },
+    {
+      "dist": 4698.9,
+      "speed": 240.2,
+      "time_s": 76.9,
+      "x": 950.1,
+      "y": -159.6,
+      "throttle": 100.0,
+      "brake": false,
+      "gear": 6
+    },
+    {
+      "dist": 4725.1,
+      "speed": 247.1,
+      "time_s": 77.3,
+      "x": 665.0,
+      "y": -209.5,
+      "throttle": 100.0,
+      "brake": false,
+      "gear": 6
+    },
+    {
+      "dist": 4751.4,
+      "speed": 252.7,
+      "time_s": 77.6,
+      "x": 353.7,
+      "y": -255.2,
+      "throttle": 100.0,
+      "brake": false,
+      "gear": 6
+    },
+    {
+      "dist": 4777.6,
+      "speed": 254.7,
+      "time_s": 78.0,
+      "x": 191.1,
+      "y": -260.1,
+      "throttle": 100.0,
+      "brake": false,
+      "gear": 6
+    },
+    {
+      "dist": 4803.9,
+      "speed": 256.0,
+      "time_s": 78.4,
+      "x": -60.7,
+      "y": -206.7,
+      "throttle": 100.0,
+      "brake": false,
+      "gear": 6
+    },
+    {
+      "dist": 4830.1,
+      "speed": 255.2,
+      "time_s": 78.8,
+      "x": -302.7,
+      "y": -93.7,
+      "throttle": 100.0,
+      "brake": false,
+      "gear": 6
+    },
+    {
+      "dist": 4856.4,
+      "speed": 252.2,
+      "time_s": 79.1,
+      "x": -491.6,
+      "y": 87.7,
+      "throttle": 100.0,
+      "brake": false,
+      "gear": 6
+    },
+    {
+      "dist": 4882.6,
+      "speed": 250.4,
+      "time_s": 79.5,
+      "x": -645.8,
+      "y": 317.6,
+      "throttle": 100.0,
+      "brake": false,
+      "gear": 6
+    },
+    {
+      "dist": 4908.9,
+      "speed": 250.0,
+      "time_s": 79.9,
+      "x": -781.8,
+      "y": 544.7,
+      "throttle": 100.0,
+      "brake": false,
+      "gear": 6
+    },
+    {
+      "dist": 4935.1,
+      "speed": 246.7,
+      "time_s": 80.3,
+      "x": -914.2,
+      "y": 773.4,
+      "throttle": 84.1,
+      "brake": false,
+      "gear": 6
+    },
+    {
+      "dist": 4961.4,
+      "speed": 234.1,
+      "time_s": 80.7,
+      "x": -1026.3,
+      "y": 1014.4,
+      "throttle": 0.0,
+      "brake": true,
+      "gear": 6
+    },
+    {
+      "dist": 4987.6,
+      "speed": 182.9,
+      "time_s": 81.1,
+      "x": -1101.7,
+      "y": 1315.5,
+      "throttle": 0.0,
+      "brake": true,
+      "gear": 6
+    },
+    {
+      "dist": 5013.9,
+      "speed": 145.7,
+      "time_s": 81.7,
+      "x": -1119.4,
+      "y": 1561.6,
+      "throttle": 0.0,
+      "brake": true,
+      "gear": 4
+    },
+    {
+      "dist": 5040.1,
+      "speed": 127.1,
+      "time_s": 82.4,
+      "x": -1097.8,
+      "y": 1731.9,
+      "throttle": 0.0,
+      "brake": false,
+      "gear": 3
+    },
+    {
+      "dist": 5066.4,
+      "speed": 125.5,
+      "time_s": 83.2,
+      "x": -950.8,
+      "y": 1925.1,
+      "throttle": 49.6,
+      "brake": false,
+      "gear": 3
+    },
+    {
+      "dist": 5092.6,
+      "speed": 142.5,
+      "time_s": 83.9,
+      "x": -696.3,
+      "y": 1976.9,
+      "throttle": 76.7,
+      "brake": false,
+      "gear": 3
+    },
+    {
+      "dist": 5118.9,
+      "speed": 165.0,
+      "time_s": 84.5,
+      "x": -430.6,
+      "y": 2006.2,
+      "throttle": 100.0,
+      "brake": false,
+      "gear": 4
+    },
+    {
+      "dist": 5145.1,
+      "speed": 179.0,
+      "time_s": 85.0,
+      "x": -164.8,
+      "y": 2027.1,
+      "throttle": 100.0,
+      "brake": false,
+      "gear": 4
+    },
+    {
+      "dist": 5171.4,
+      "speed": 195.2,
+      "time_s": 85.5,
+      "x": 133.0,
+      "y": 2042.0,
+      "throttle": 100.0,
+      "brake": false,
+      "gear": 4
+    },
+    {
+      "dist": 5197.6,
+      "speed": 204.9,
+      "time_s": 86.0,
+      "x": 364.9,
+      "y": 2056.3,
+      "throttle": 100.0,
+      "brake": false,
+      "gear": 5
+    },
+    {
+      "dist": 5223.9,
+      "speed": 213.6,
+      "time_s": 86.5,
+      "x": 632.3,
+      "y": 2088.0,
+      "throttle": 100.0,
+      "brake": false,
+      "gear": 5
+    }
+  ]
+}
