@@ -1,0 +1,148 @@
+{
+  "driver": "LIN",
+  "team": "Racing Bulls",
+  "laps": [
+    {
+      "lap": 1,
+      "deploy_pct": 6.34,
+      "harvest_pct": 31.57,
+      "clip_pct": 0.91,
+      "neutral_pct": 61.19,
+      "normalized_deploy": 16.33,
+      "normalized_harvest": 81.32,
+      "normalized_clip": 2.34,
+      "is_vsc": false
+    },
+    {
+      "lap": 2,
+      "deploy_pct": 5.81,
+      "harvest_pct": 29.89,
+      "clip_pct": 0.71,
+      "neutral_pct": 63.6,
+      "normalized_deploy": 15.96,
+      "normalized_harvest": 82.09,
+      "normalized_clip": 1.95,
+      "is_vsc": false
+    },
+    {
+      "lap": 3,
+      "deploy_pct": 6.29,
+      "harvest_pct": 29.09,
+      "clip_pct": 0.29,
+      "neutral_pct": 64.33,
+      "normalized_deploy": 17.63,
+      "normalized_harvest": 81.55,
+      "normalized_clip": 0.81,
+      "is_vsc": false
+    },
+    {
+      "lap": 4,
+      "deploy_pct": 5.15,
+      "harvest_pct": 27.39,
+      "clip_pct": 0.15,
+      "neutral_pct": 67.3,
+      "normalized_deploy": 15.75,
+      "normalized_harvest": 83.79,
+      "normalized_clip": 0.46,
+      "is_vsc": false
+    },
+    {
+      "lap": 5,
+      "deploy_pct": 6.44,
+      "harvest_pct": 28.47,
+      "clip_pct": 0.0,
+      "neutral_pct": 65.09,
+      "normalized_deploy": 18.45,
+      "normalized_harvest": 81.55,
+      "normalized_clip": 0.0,
+      "is_vsc": false
+    },
+    {
+      "lap": 6,
+      "deploy_pct": 4.19,
+      "harvest_pct": 28.25,
+      "clip_pct": 1.2,
+      "neutral_pct": 66.37,
+      "normalized_deploy": 12.46,
+      "normalized_harvest": 83.98,
+      "normalized_clip": 3.57,
+      "is_vsc": false
+    },
+    {
+      "lap": 7,
+      "deploy_pct": 3.72,
+      "harvest_pct": 27.08,
+      "clip_pct": 0.29,
+      "neutral_pct": 68.91,
+      "normalized_deploy": 11.97,
+      "normalized_harvest": 87.1,
+      "normalized_clip": 0.93,
+      "is_vsc": false
+    },
+    {
+      "lap": 8,
+      "deploy_pct": 5.23,
+      "harvest_pct": 29.94,
+      "clip_pct": 0.58,
+      "neutral_pct": 64.24,
+      "normalized_deploy": 14.63,
+      "normalized_harvest": 83.75,
+      "normalized_clip": 1.62,
+      "is_vsc": false
+    },
+    {
+      "lap": 9,
+      "deploy_pct": 4.98,
+      "harvest_pct": 26.06,
+      "clip_pct": 0.29,
+      "neutral_pct": 68.67,
+      "normalized_deploy": 15.9,
+      "normalized_harvest": 83.18,
+      "normalized_clip": 0.93,
+      "is_vsc": false
+    },
+    {
+      "lap": 10,
+      "deploy_pct": 4.24,
+      "harvest_pct": 28.01,
+      "clip_pct": 0.57,
+      "neutral_pct": 67.19,
+      "normalized_deploy": 12.92,
+      "normalized_harvest": 85.34,
+      "normalized_clip": 1.74,
+      "is_vsc": true
+    },
+    {
+      "lap": 11,
+      "deploy_pct": 3.29,
+      "harvest_pct": 28.38,
+      "clip_pct": 1.05,
+      "neutral_pct": 67.28,
+      "normalized_deploy": 10.06,
+      "normalized_harvest": 86.74,
+      "normalized_clip": 3.21,
+      "is_vsc": true
+    },
+    {
+      "lap": 12,
+      "deploy_pct": 0.91,
+      "harvest_pct": 32.38,
+      "clip_pct": 0.26,
+      "neutral_pct": 66.45,
+      "normalized_deploy": 2.71,
+      "normalized_harvest": 96.51,
+      "normalized_clip": 0.77,
+      "is_vsc": true
+    }
+  ],
+  "summary": {
+    "avg_deploy": 4.72,
+    "avg_harvest": 28.88,
+    "avg_clip": 0.53,
+    "avg_neutral": 65.89,
+    "normalized_deploy": 13.83,
+    "normalized_harvest": 84.62,
+    "normalized_clip": 1.55,
+    "dc_ratio": 8.92
+  }
+}

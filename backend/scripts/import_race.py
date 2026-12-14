@@ -22,6 +22,7 @@ import json
 import math
 import re
 import sys
+import unicodedata
 from pathlib import Path
 from typing import Any
 
@@ -120,9 +121,11 @@ _COUNTRY_OVERRIDES = {
     "hungarian": "hungary",
     "dutch": "netherlands",
     "mexican": "mexico",
+    "mexico city": "mexico",
     "brazilian": "brazil",
     "canadian": "canada",
     "bahrain": "bahrain",
+    "bahrain grand prix in malaysia": "malaysia",
     "saudi arabian": "saudi-arabia",
     "emilia romagna": "emilia-romagna",
     "las vegas": "las-vegas",
@@ -149,6 +152,9 @@ def _derive_event_slug(event_name: str) -> str:
 
     # Remove "Grand Prix" suffix (case insensitive)
     cleaned = re.sub(r"\s*grand\s*prix\s*$", "", name, flags=re.IGNORECASE).strip()
+
+    # Fold accents so "São Paulo" matches the "sao paulo" override.
+    cleaned = unicodedata.normalize("NFKD", cleaned).encode("ascii", "ignore").decode("ascii")
 
     # Check overrides first
     lower_cleaned = cleaned.lower()

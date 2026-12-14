@@ -13,6 +13,7 @@ from backend.app.services.data_loader import (
     load_race_info,
     load_classics,
     load_races,
+    load_season,
     load_standings,
 )
 
@@ -49,6 +50,15 @@ def get_standings() -> dict:
         return load_standings()
     except FileNotFoundError:
         raise HTTPException(status_code=404, detail="Standings not available")
+
+
+@router.get("/season/{year}")
+def get_season(year: int) -> dict:
+    """Season recap: results grid, records, teammate battles, team pace."""
+    try:
+        return load_season(year)
+    except FileNotFoundError:
+        raise HTTPException(status_code=404, detail="Season recap not available")
 
 
 def _count_periods(lap_numbers: list[int]) -> int:
