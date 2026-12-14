@@ -1,0 +1,4732 @@
+{
+ "season": 2026,
+ "rounds": 23,
+ "rounds_scheduled": 23,
+ "final": true,
+ "champion": {
+  "code": "ANT",
+  "name": "Andrea Kimi Antonelli",
+  "team": "Mercedes",
+  "position": 1,
+  "points": 442.0,
+  "starts": 23,
+  "wins": 10,
+  "podiums": 18,
+  "poles": 8,
+  "laps_led": 491,
+  "dnfs": 1,
+  "best": 1,
+  "avg_finish": 2.7,
+  "avg_grid": 3.8
+ },
+ "champion_margin": 101.0,
+ "constructors": [
+  {
+   "position": 1,
+   "name": "Mercedes",
+   "points": 736.0,
+   "wins": 13
+  },
+  {
+   "position": 2,
+   "name": "Ferrari",
+   "points": 545.0,
+   "wins": 2
+  },
+  {
+   "position": 3,
+   "name": "Red Bull Racing",
+   "points": 485.0,
+   "wins": 5
+  },
+  {
+   "position": 4,
+   "name": "McLaren",
+   "points": 484.0,
+   "wins": 3
+  },
+  {
+   "position": 5,
+   "name": "Racing Bulls",
+   "points": 116.0,
+   "wins": 0
+  },
+  {
+   "position": 6,
+   "name": "Alpine",
+   "points": 89.0,
+   "wins": 0
+  },
+  {
+   "position": 7,
+   "name": "Haas F1 Team",
+   "points": 32.0,
+   "wins": 0
+  },
+  {
+   "position": 8,
+   "name": "Audi",
+   "points": 29.0,
+   "wins": 0
+  },
+  {
+   "position": 9,
+   "name": "Williams",
+   "points": 16.0,
+   "wins": 0
+  },
+  {
+   "position": 10,
+   "name": "Aston Martin",
+   "points": 7.0,
+   "wins": 0
+  },
+  {
+   "position": 11,
+   "name": "Cadillac",
+   "points": 0.0,
+   "wins": 0
+  }
+ ],
+ "numbers": {
+  "races": 23,
+  "winners": 6,
+  "winning_teams": 4,
+  "pole_sitters": 7,
+  "sc_periods": 13,
+  "vsc_periods": 29,
+  "red_flags": 4,
+  "wet_races": 4
+ },
+ "races": [
+  {
+   "round": 1,
+   "id": "2026-australia",
+   "name": "Australian Grand Prix",
+   "code": "AUS",
+   "date": "2026-03-08",
+   "circuit": "Melbourne",
+   "winner": "RUS",
+   "winner_team": "Mercedes",
+   "winner_grid": 1,
+   "runner_up": "ANT",
+   "margin_s": 2.974,
+   "pole": "RUS",
+   "sc": 0,
+   "vsc": 3,
+   "red_flags": 0,
+   "wet": false,
+   "headline_en": "Russell converted his pole position into a lights-to-flag victory at the Australian Grand Prix, with the decisive moment arriving on Lap 12 when he pitted under the first VSC window and switched to hard tyres for a 46-lap stint that never degraded, his average pace of 1:23.1 on that compound setting the benchmark for the entire field.",
+   "headline_tr": "Russell, Avustralya Grand Prix'sinde pole pozisyonunu start-bitiş zaferlerine dönüştürdü; belirleyici an ise 12."
+  },
+  {
+   "round": 2,
+   "id": "2026-china",
+   "name": "Chinese Grand Prix",
+   "code": "CHN",
+   "date": "2026-03-15",
+   "circuit": "Shanghai",
+   "winner": "ANT",
+   "winner_team": "Mercedes",
+   "winner_grid": 1,
+   "runner_up": "RUS",
+   "margin_s": 5.515,
+   "pole": "ANT",
+   "sc": 1,
+   "vsc": 0,
+   "red_flags": 0,
+   "wet": false,
+   "headline_en": "ANT won the Chinese Grand Prix after a perfectly timed Lap 10 Safety Car stop converted an early pit into an optimal one-stop race on hard tires.",
+   "headline_tr": "ANT, 10."
+  },
+  {
+   "round": 3,
+   "id": "2026-japan",
+   "name": "Japanese Grand Prix",
+   "code": "JPN",
+   "date": "2026-03-29",
+   "circuit": "Suzuka",
+   "winner": "ANT",
+   "winner_team": "Mercedes",
+   "winner_grid": 1,
+   "runner_up": "PIA",
+   "margin_s": 13.722,
+   "pole": "ANT",
+   "sc": 1,
+   "vsc": 0,
+   "red_flags": 0,
+   "wet": false,
+   "headline_en": "Ant took pole and led every lap at Suzuka, sealing the Japanese Grand Prix with a dominant display that included the race's only sub-1:32.5 lap, a 1:32.432 set on lap 49 of his 31-lap hard-compound stint.",
+   "headline_tr": "Ant, Suzuka'da pole pozisyonundan başlayıp her turda liderliği sürdürerek Japonya Grand Prix'sini, 31 turluk sert lastik stintinin 49."
+  },
+  {
+   "round": 4,
+   "id": "2026-miami",
+   "name": "Miami Grand Prix",
+   "code": "MIA",
+   "date": "2026-05-03",
+   "circuit": "Miami Gardens",
+   "winner": "ANT",
+   "winner_team": "Mercedes",
+   "winner_grid": 1,
+   "runner_up": "NOR",
+   "margin_s": 3.264,
+   "pole": "ANT",
+   "sc": 1,
+   "vsc": 0,
+   "red_flags": 0,
+   "wet": true,
+   "headline_en": "Antonelli converted pole position into a commanding Miami Grand Prix victory, executing a clean 1-stop strategy and reclaiming the lead within 2 laps of the Safety Car restart after dropping to P3 during the Lap 5-11 caution period.",
+   "headline_tr": "Antonelli, pole pozisyonunu ikna edici bir Miami Grand Prix zaferine dönüştürdü; temiz bir 1 pit stoplu strateji uygulayarak 5-11."
+  },
+  {
+   "round": 5,
+   "id": "2026-canada",
+   "name": "Canadian Grand Prix",
+   "code": "CAN",
+   "date": "2026-05-24",
+   "circuit": "Montréal",
+   "winner": "ANT",
+   "winner_team": "Mercedes",
+   "winner_grid": 2,
+   "runner_up": "HAM",
+   "margin_s": 10.768,
+   "pole": "RUS",
+   "sc": 0,
+   "vsc": 3,
+   "red_flags": 0,
+   "wet": false,
+   "headline_en": "Antonelli won the Canadian Grand Prix from P2 on the grid, inheriting the lead after his teammate Russell retired from P1 on Lap 30 and then pitting under the first VSC on Lap 31 to switch from a 31-lap-old Soft to a fresh Medium.",
+   "headline_tr": "Antonelli, Kanada Grand Prix'sini ikinci grid pozisyonundan kazandı; takım arkadaşı Russell'ın 30."
+  },
+  {
+   "round": 6,
+   "id": "2026-monaco",
+   "name": "Monaco Grand Prix",
+   "code": "MON",
+   "date": "2026-06-07",
+   "circuit": "Monte Carlo",
+   "winner": "ANT",
+   "winner_team": "Mercedes",
+   "winner_grid": 1,
+   "runner_up": "HAM",
+   "margin_s": 6.271,
+   "pole": "ANT",
+   "sc": 1,
+   "vsc": 0,
+   "red_flags": 1,
+   "wet": false,
+   "headline_en": "Antonelli converted pole position into a dominant Monaco victory, leading every 78 laps from lights-out and setting the fastest lap of 1:13.481 on lap 76.",
+   "headline_tr": "Antonelli, pole pozisyonundan Monaco zaferine uzanan baskın bir yarış sergiledi; start ışıklarından itibaren tüm 78 turda liderliği bırakmadı ve 76."
+  },
+  {
+   "round": 7,
+   "id": "2026-barcelona",
+   "name": "Barcelona Grand Prix",
+   "code": "BCN",
+   "date": "2026-06-14",
+   "circuit": "Barcelona",
+   "winner": "HAM",
+   "winner_team": "Ferrari",
+   "winner_grid": 2,
+   "runner_up": "RUS",
+   "margin_s": 19.561,
+   "pole": "RUS",
+   "sc": 0,
+   "vsc": 4,
+   "red_flags": 0,
+   "wet": false,
+   "headline_en": "Hamilton won the Barcelona Grand Prix by executing a perfectly timed pit stop on Lap 41 directly under the Virtual Safety Car, collecting fresh hard tires at zero cost and emerging in P1 with an unassailable 25-lap lead.",
+   "headline_tr": "Hamilton, Barcelona Grand Prix'ini 41."
+  },
+  {
+   "round": 8,
+   "id": "2026-austria",
+   "name": "Austrian Grand Prix",
+   "code": "AUT",
+   "date": "2026-06-28",
+   "circuit": "Spielberg",
+   "winner": "RUS",
+   "winner_team": "Mercedes",
+   "winner_grid": 1,
+   "runner_up": "VER",
+   "margin_s": 1.611,
+   "pole": "RUS",
+   "sc": 0,
+   "vsc": 2,
+   "red_flags": 0,
+   "wet": false,
+   "headline_en": "Russell won the Austrian Grand Prix from pole, leading 57 of 71 laps in a race decided entirely by strategy rather than pace.",
+   "headline_tr": "Russell, Avusturya Grand Prix'ini pole pozisyonundan kazandı; 71 turun 57'sinde liderliği elinde tutan Rus için yarışı belirleyen etken hız değil, tamamen strateji oldu."
+  },
+  {
+   "round": 9,
+   "id": "2026-great-britain",
+   "name": "British Grand Prix",
+   "code": "GBR",
+   "date": "2026-07-05",
+   "circuit": "Silverstone",
+   "winner": "LEC",
+   "winner_team": "Ferrari",
+   "winner_grid": 2,
+   "runner_up": "RUS",
+   "margin_s": 0.427,
+   "pole": "ANT",
+   "sc": 1,
+   "vsc": 2,
+   "red_flags": 0,
+   "wet": false,
+   "headline_en": "Leclerc converted a P2 grid start into a commanding British Grand Prix victory, delivering Ferrari's first Silverstone win of the 2026 era through a flawless 2-stop strategy on Laps 25 and 48.",
+   "headline_tr": "Leclerc, 2."
+  },
+  {
+   "round": 10,
+   "id": "2026-belgium",
+   "name": "Belgian Grand Prix",
+   "code": "BEL",
+   "date": "2026-07-19",
+   "circuit": "Spa-Francorchamps",
+   "winner": "ANT",
+   "winner_team": "Mercedes",
+   "winner_grid": 1,
+   "runner_up": "LEC",
+   "margin_s": 1.952,
+   "pole": "ANT",
+   "sc": 1,
+   "vsc": 1,
+   "red_flags": 0,
+   "wet": false,
+   "headline_en": "Antonelli converted pole into a commanding Belgian Grand Prix victory, leading 29 of 44 laps on a day that turned bittersweet for Mercedes almost immediately: on Lap 2, running behind the Safety Car deployed for the opening-lap chaos, Hamilton collided with Russell at Turn 6 and put the second Mercedes out on the spot.",
+   "headline_tr": "Antonelli, Belçika Grand Prix'sinde pole pozisyonunu ezici bir zafere çevirdi ve 44 turun 29'unda liderlik yaptı."
+  },
+  {
+   "round": 11,
+   "id": "2026-hungary",
+   "name": "Hungarian Grand Prix",
+   "code": "HUN",
+   "date": "2026-07-26",
+   "circuit": "Budapest",
+   "winner": "NOR",
+   "winner_team": "McLaren",
+   "winner_grid": 1,
+   "runner_up": "VER",
+   "margin_s": 15.08,
+   "pole": "NOR",
+   "sc": 0,
+   "vsc": 1,
+   "red_flags": 0,
+   "wet": false,
+   "headline_en": "Norris converted pole into a Hungarian Grand Prix win, but he had to take the lead three separate times to keep it.",
+   "headline_tr": "Norris pole pozisyonunu Macaristan Grand Prix zaferine çevirdi ama liderliği elinde tutmak için onu üç ayrı kez almak zorunda kaldı."
+  },
+  {
+   "round": 12,
+   "id": "2026-netherlands",
+   "name": "Dutch Grand Prix",
+   "code": "NED",
+   "date": "2026-08-23",
+   "circuit": "Zandvoort",
+   "winner": "NOR",
+   "winner_team": "McLaren",
+   "winner_grid": 1,
+   "runner_up": "ANT",
+   "margin_s": 11.536,
+   "pole": "NOR",
+   "sc": 0,
+   "vsc": 2,
+   "red_flags": 1,
+   "wet": true,
+   "headline_en": "Norris converted pole into a Dutch Grand Prix win on an afternoon that barely started before it stopped.",
+   "headline_tr": "Norris, daha başlamadan duran bir öğleden sonrada pole pozisyonunu Hollanda Grand Prix zaferine çevirdi."
+  },
+  {
+   "round": 13,
+   "id": "2026-italy",
+   "name": "Italian Grand Prix",
+   "code": "ITA",
+   "date": "2026-09-06",
+   "circuit": "Monza",
+   "winner": "ANT",
+   "winner_team": "Mercedes",
+   "winner_grid": 19,
+   "runner_up": "RUS",
+   "margin_s": 3.857,
+   "pole": "GAS",
+   "sc": 1,
+   "vsc": 1,
+   "red_flags": 1,
+   "wet": false,
+   "headline_en": "Antonelli won the Italian Grand Prix from 19th on the grid, and he did it twice.",
+   "headline_tr": "Antonelli İtalya Grand Prix'sini gridin 19."
+  },
+  {
+   "round": 14,
+   "id": "2026-spain",
+   "name": "Spanish Grand Prix",
+   "code": "MAD",
+   "date": "2026-09-13",
+   "circuit": "Madrid",
+   "winner": "ANT",
+   "winner_team": "Mercedes",
+   "winner_grid": 2,
+   "runner_up": "VER",
+   "margin_s": 4.351,
+   "pole": "NOR",
+   "sc": 0,
+   "vsc": 1,
+   "red_flags": 0,
+   "wet": false,
+   "headline_en": "Antonelli won the Spanish Grand Prix at Madrid from second on the grid, and the race turned on a single lap.",
+   "headline_tr": "Antonelli Madrid'deki İspanya Grand Prix'sini gridin ikinci sırasından kazandı ve yarış tek bir turda döndü."
+  },
+  {
+   "round": 15,
+   "id": "2026-azerbaijan",
+   "name": "Azerbaijan Grand Prix",
+   "code": "AZE",
+   "date": "2026-09-26",
+   "circuit": "Baku",
+   "winner": "RUS",
+   "winner_team": "Mercedes",
+   "winner_grid": 1,
+   "runner_up": "VER",
+   "margin_s": 0.196,
+   "pole": "RUS",
+   "sc": 1,
+   "vsc": 0,
+   "red_flags": 0,
+   "wet": false,
+   "headline_en": "Russell won the Azerbaijan Grand Prix from pole, led all 51 laps and still only beat Verstappen by 0.196s.",
+   "headline_tr": "Russell Azerbaycan Grand Prix'sini pole'den kazandı, 51 turun hepsini önde götürdü ve yine de Verstappen'i sadece 0.196 saniyeyle geçebildi."
+  },
+  {
+   "round": 16,
+   "id": "2026-malaysia",
+   "name": "Bahrain Grand Prix in Malaysia",
+   "code": "MAL",
+   "date": "2026-10-04",
+   "circuit": "Kuala Lumpur",
+   "winner": "VER",
+   "winner_team": "Red Bull Racing",
+   "winner_grid": 1,
+   "runner_up": "ANT",
+   "margin_s": 2.307,
+   "pole": "VER",
+   "sc": 2,
+   "vsc": 1,
+   "red_flags": 0,
+   "wet": true,
+   "headline_en": "Verstappen won the Bahrain Grand Prix in Malaysia from pole by 2.307s from Antonelli, with Hamilton third.",
+   "headline_tr": "Verstappen Malezya'da düzenlenen Bahreyn Grand Prix'sini pole'den başlayıp Antonelli'nin 2.307 saniye önünde kazandı; Hamilton üçüncü oldu."
+  },
+  {
+   "round": 17,
+   "id": "2026-singapore",
+   "name": "Singapore Grand Prix",
+   "code": "SGP",
+   "date": "2026-10-11",
+   "circuit": "Marina Bay",
+   "winner": "VER",
+   "winner_team": "Red Bull Racing",
+   "winner_grid": 1,
+   "runner_up": "LEC",
+   "margin_s": 7.335,
+   "pole": "VER",
+   "sc": 0,
+   "vsc": 2,
+   "red_flags": 0,
+   "wet": false,
+   "headline_en": "Verstappen won the Singapore Grand Prix from pole, led all 62 laps and finished 7.335s ahead of Leclerc.",
+   "headline_tr": "Verstappen Singapur Grand Prix'sini pole'den kazandı, 62 turun hepsini önde götürdü ve Leclerc'in 7.335 saniye önünde bitirdi."
+  },
+  {
+   "round": 18,
+   "id": "2026-usa",
+   "name": "United States Grand Prix",
+   "code": "USA",
+   "date": "2026-10-25",
+   "circuit": "Austin",
+   "winner": "ANT",
+   "winner_team": "Mercedes",
+   "winner_grid": 1,
+   "runner_up": "LEC",
+   "margin_s": 13.078,
+   "pole": "ANT",
+   "sc": 0,
+   "vsc": 2,
+   "red_flags": 0,
+   "wet": false,
+   "headline_en": "Antonelli won the United States Grand Prix from pole, 13.078s ahead of Leclerc, after leading every lap except 25 to 31.",
+   "headline_tr": "Antonelli Amerika Birleşik Devletleri Grand Prix'sini pole'den kazandı; 25."
+  },
+  {
+   "round": 19,
+   "id": "2026-mexico",
+   "name": "Mexico City Grand Prix",
+   "code": "MEX",
+   "date": "2026-11-01",
+   "circuit": "Mexico City",
+   "winner": "VER",
+   "winner_team": "Red Bull Racing",
+   "winner_grid": 5,
+   "runner_up": "HAM",
+   "margin_s": 0.799,
+   "pole": "HAM",
+   "sc": 2,
+   "vsc": 1,
+   "red_flags": 1,
+   "wet": false,
+   "headline_en": "Verstappen won the Mexico City Grand Prix by 0.799s from Hamilton, and Antonelli's third place made him the 2026 world champion with four races to go, 380 points to Verstappen's 261.",
+   "headline_tr": "Verstappen Meksiko Grand Prix'sini Hamilton'ın 0.799 saniye önünde kazandı; Antonelli'nin üçüncülüğü ise onu dört yarış kala 2026 dünya şampiyonu yaptı: 380 puan, Verstappen'de 261."
+  },
+  {
+   "round": 20,
+   "id": "2026-sao-paulo",
+   "name": "São Paulo Grand Prix",
+   "code": "SAO",
+   "date": "2026-11-08",
+   "circuit": "São Paulo",
+   "winner": "NOR",
+   "winner_team": "McLaren",
+   "winner_grid": 1,
+   "runner_up": "VER",
+   "margin_s": 14.602,
+   "pole": "NOR",
+   "sc": 0,
+   "vsc": 0,
+   "red_flags": 0,
+   "wet": true,
+   "headline_en": "Norris won the São Paulo Grand Prix from pole by 14.602s, and Russell's fourth place with Antonelli fifth made Mercedes the 2026 constructors' champions with three races left.",
+   "headline_tr": "Norris São Paulo Grand Prix'sini pole'den 14.602 saniye farkla kazandı; Russell'ın dördüncülüğü ve Antonelli'nin beşinciliği de üç yarış kala Mercedes'i 2026 takımlar şampiyonu yaptı."
+  },
+  {
+   "round": 21,
+   "id": "2026-las-vegas",
+   "name": "Las Vegas Grand Prix",
+   "code": "LAS",
+   "date": "2026-11-22",
+   "circuit": "Las Vegas",
+   "winner": "VER",
+   "winner_team": "Red Bull Racing",
+   "winner_grid": 1,
+   "runner_up": "NOR",
+   "margin_s": 0.639,
+   "pole": "ANT",
+   "sc": 1,
+   "vsc": 0,
+   "red_flags": 0,
+   "wet": false,
+   "headline_en": "Verstappen won the Las Vegas Grand Prix by 0.639s from Norris, his fourth win of 2026, in a race where the first six were still covered by 2.4s with three laps to go.",
+   "headline_tr": "Verstappen Las Vegas Grand Prix'sini Norris'in 0.639 saniye önünde kazandı; bu onun 2026'daki dördüncü galibiyetiydi ve yarışın bitimine üç tur kala ilk altı hâlâ 2.4 saniyenin içindeydi."
+  },
+  {
+   "round": 22,
+   "id": "2026-qatar",
+   "name": "Qatar Grand Prix",
+   "code": "QAT",
+   "date": "2026-11-29",
+   "circuit": "Lusail",
+   "winner": "ANT",
+   "winner_team": "Mercedes",
+   "winner_grid": 2,
+   "runner_up": "RUS",
+   "margin_s": 31.476,
+   "pole": "RUS",
+   "sc": 0,
+   "vsc": 1,
+   "red_flags": 0,
+   "wet": false,
+   "headline_en": "Antonelli won the Qatar Grand Prix by 31.476s from Russell for his tenth win of 2026, after debris trapped in the floor of Russell's car cost him the lead.",
+   "headline_tr": "Antonelli Katar Grand Prix'sini Russell'ın 31.476 saniye önünde kazanarak 2026'daki onuncu galibiyetini aldı; Russell'ın aracının tabanına sıkışan enkaz ona liderliği kaybettirdi."
+  },
+  {
+   "round": 23,
+   "id": "2026-abu-dhabi",
+   "name": "Abu Dhabi Grand Prix",
+   "code": "ABU",
+   "date": "2026-12-06",
+   "circuit": "Yas Marina",
+   "winner": "VER",
+   "winner_team": "Red Bull Racing",
+   "winner_grid": 4,
+   "runner_up": "PIA",
+   "margin_s": 1.672,
+   "pole": "HAD",
+   "sc": 0,
+   "vsc": 2,
+   "red_flags": 0,
+   "wet": false,
+   "headline_en": "Verstappen won the season finale in Abu Dhabi by 1.672s from Piastri, his fifth win of 2026, after passing him for the lead on Lap 57 of 58.",
+   "headline_tr": "Verstappen sezon finali Abu Dabi'de 58 turluk yarışın 57."
+  }
+ ],
+ "drivers": [
+  {
+   "code": "ANT",
+   "name": "Andrea Kimi Antonelli",
+   "team": "Mercedes",
+   "position": 1,
+   "points": 442.0,
+   "starts": 23,
+   "wins": 10,
+   "podiums": 18,
+   "poles": 8,
+   "laps_led": 491,
+   "dnfs": 1,
+   "best": 1,
+   "avg_finish": 2.7,
+   "avg_grid": 3.8
+  },
+  {
+   "code": "VER",
+   "name": "Max Verstappen",
+   "team": "Red Bull Racing",
+   "position": 2,
+   "points": 341.0,
+   "starts": 23,
+   "wins": 5,
+   "podiums": 14,
+   "poles": 2,
+   "laps_led": 198,
+   "dnfs": 4,
+   "best": 1,
+   "avg_finish": 2.8,
+   "avg_grid": 5.9
+  },
+  {
+   "code": "RUS",
+   "name": "George Russell",
+   "team": "Mercedes",
+   "position": 3,
+   "points": 294.0,
+   "starts": 23,
+   "wins": 3,
+   "podiums": 9,
+   "poles": 6,
+   "laps_led": 275,
+   "dnfs": 3,
+   "best": 1,
+   "avg_finish": 4.4,
+   "avg_grid": 3.9
+  },
+  {
+   "code": "NOR",
+   "name": "Lando Norris",
+   "team": "McLaren",
+   "position": 4,
+   "points": 284.0,
+   "starts": 22,
+   "wins": 3,
+   "podiums": 7,
+   "poles": 4,
+   "laps_led": 164,
+   "dnfs": 3,
+   "best": 1,
+   "avg_finish": 4.1,
+   "avg_grid": 5.0
+  },
+  {
+   "code": "HAM",
+   "name": "Lewis Hamilton",
+   "team": "Ferrari",
+   "position": 5,
+   "points": 283.0,
+   "starts": 23,
+   "wins": 1,
+   "podiums": 7,
+   "poles": 1,
+   "laps_led": 43,
+   "dnfs": 1,
+   "best": 1,
+   "avg_finish": 4.5,
+   "avg_grid": 5.4
+  },
+  {
+   "code": "LEC",
+   "name": "Charles Leclerc",
+   "team": "Ferrari",
+   "position": 6,
+   "points": 262.0,
+   "starts": 23,
+   "wins": 1,
+   "podiums": 6,
+   "poles": 0,
+   "laps_led": 151,
+   "dnfs": 3,
+   "best": 1,
+   "avg_finish": 4.7,
+   "avg_grid": 5
+  },
+  {
+   "code": "PIA",
+   "name": "Oscar Piastri",
+   "team": "McLaren",
+   "position": 7,
+   "points": 200.0,
+   "starts": 21,
+   "wins": 0,
+   "podiums": 5,
+   "poles": 0,
+   "laps_led": 63,
+   "dnfs": 1,
+   "best": 2,
+   "avg_finish": 6.2,
+   "avg_grid": 6.6
+  },
+  {
+   "code": "HAD",
+   "name": "Isack Hadjar",
+   "team": "Red Bull Racing",
+   "position": 8,
+   "points": 130.0,
+   "starts": 20,
+   "wins": 0,
+   "podiums": 2,
+   "poles": 1,
+   "laps_led": 0,
+   "dnfs": 2,
+   "best": 3,
+   "avg_finish": 6.9,
+   "avg_grid": 8.1
+  },
+  {
+   "code": "LAW",
+   "name": "Liam Lawson",
+   "team": "Racing Bulls",
+   "position": 9,
+   "points": 91.0,
+   "starts": 23,
+   "wins": 0,
+   "podiums": 0,
+   "poles": 0,
+   "laps_led": 0,
+   "dnfs": 1,
+   "best": 6,
+   "avg_finish": 9.0,
+   "avg_grid": 10.7
+  },
+  {
+   "code": "GAS",
+   "name": "Pierre Gasly",
+   "team": "Alpine",
+   "position": 10,
+   "points": 54.0,
+   "starts": 23,
+   "wins": 0,
+   "podiums": 1,
+   "poles": 1,
+   "laps_led": 1,
+   "dnfs": 2,
+   "best": 3,
+   "avg_finish": 10.1,
+   "avg_grid": 10.3
+  },
+  {
+   "code": "LIN",
+   "name": "Arvid Lindblad",
+   "team": "Racing Bulls",
+   "position": 11,
+   "points": 38.0,
+   "starts": 22,
+   "wins": 0,
+   "podiums": 0,
+   "poles": 0,
+   "laps_led": 0,
+   "dnfs": 4,
+   "best": 7,
+   "avg_finish": 10.2,
+   "avg_grid": 11.3
+  },
+  {
+   "code": "COL",
+   "name": "Franco Colapinto",
+   "team": "Alpine",
+   "position": 12,
+   "points": 35.0,
+   "starts": 23,
+   "wins": 0,
+   "podiums": 0,
+   "poles": 0,
+   "laps_led": 0,
+   "dnfs": 3,
+   "best": 6,
+   "avg_finish": 11.3,
+   "avg_grid": 13.1
+  },
+  {
+   "code": "BEA",
+   "name": "Oliver Bearman",
+   "team": "Haas F1 Team",
+   "position": 13,
+   "points": 24.0,
+   "starts": 23,
+   "wins": 0,
+   "podiums": 0,
+   "poles": 0,
+   "laps_led": 0,
+   "dnfs": 6,
+   "best": 5,
+   "avg_finish": 12.3,
+   "avg_grid": 14.3
+  },
+  {
+   "code": "BOR",
+   "name": "Gabriel Bortoleto",
+   "team": "Audi",
+   "position": 14,
+   "points": 15.0,
+   "starts": 22,
+   "wins": 0,
+   "podiums": 0,
+   "poles": 0,
+   "laps_led": 0,
+   "dnfs": 2,
+   "best": 8,
+   "avg_finish": 11.8,
+   "avg_grid": 13.3
+  },
+  {
+   "code": "HUL",
+   "name": "Nico Hülkenberg",
+   "team": "Audi",
+   "position": 15,
+   "points": 14.0,
+   "starts": 22,
+   "wins": 0,
+   "podiums": 0,
+   "poles": 0,
+   "laps_led": 0,
+   "dnfs": 3,
+   "best": 8,
+   "avg_finish": 11.1,
+   "avg_grid": 11.7
+  },
+  {
+   "code": "SAI",
+   "name": "Carlos Sainz",
+   "team": "Williams",
+   "position": 16,
+   "points": 11.0,
+   "starts": 23,
+   "wins": 0,
+   "podiums": 0,
+   "poles": 0,
+   "laps_led": 0,
+   "dnfs": 3,
+   "best": 8,
+   "avg_finish": 13.8,
+   "avg_grid": 15.7
+  },
+  {
+   "code": "OCO",
+   "name": "Esteban Ocon",
+   "team": "Haas F1 Team",
+   "position": 17,
+   "points": 7.0,
+   "starts": 18,
+   "wins": 0,
+   "podiums": 0,
+   "poles": 0,
+   "laps_led": 0,
+   "dnfs": 1,
+   "best": 8,
+   "avg_finish": 13.1,
+   "avg_grid": 14.7
+  },
+  {
+   "code": "ALO",
+   "name": "Fernando Alonso",
+   "team": "Aston Martin",
+   "position": 18,
+   "points": 7.0,
+   "starts": 23,
+   "wins": 0,
+   "podiums": 0,
+   "poles": 0,
+   "laps_led": 0,
+   "dnfs": 9,
+   "best": 8,
+   "avg_finish": 14.7,
+   "avg_grid": 18.1
+  },
+  {
+   "code": "ALB",
+   "name": "Alexander Albon",
+   "team": "Williams",
+   "position": 19,
+   "points": 5.0,
+   "starts": 21,
+   "wins": 0,
+   "podiums": 0,
+   "poles": 0,
+   "laps_led": 0,
+   "dnfs": 6,
+   "best": 8,
+   "avg_finish": 15.1,
+   "avg_grid": 16
+  },
+  {
+   "code": "TSU",
+   "name": "Yuki Tsunoda",
+   "team": "Racing Bulls",
+   "position": 20,
+   "points": 1.0,
+   "starts": 3,
+   "wins": 0,
+   "podiums": 0,
+   "poles": 0,
+   "laps_led": 0,
+   "dnfs": 0,
+   "best": 10,
+   "avg_finish": 11.7,
+   "avg_grid": 14
+  },
+  {
+   "code": "HIR",
+   "name": "Ryo Hirakawa",
+   "team": "Haas F1 Team",
+   "position": 21,
+   "points": 1.0,
+   "starts": 1,
+   "wins": 0,
+   "podiums": 0,
+   "poles": 0,
+   "laps_led": 0,
+   "dnfs": 0,
+   "best": 10,
+   "avg_finish": 10,
+   "avg_grid": 18
+  },
+  {
+   "code": "STR",
+   "name": "Lance Stroll",
+   "team": "Aston Martin",
+   "position": 22,
+   "points": 0.0,
+   "starts": 23,
+   "wins": 0,
+   "podiums": 0,
+   "poles": 0,
+   "laps_led": 0,
+   "dnfs": 14,
+   "best": 12,
+   "avg_finish": 15.9,
+   "avg_grid": 20.2
+  },
+  {
+   "code": "BOT",
+   "name": "Valtteri Bottas",
+   "team": "Cadillac",
+   "position": 23,
+   "points": 0.0,
+   "starts": 22,
+   "wins": 0,
+   "podiums": 0,
+   "poles": 0,
+   "laps_led": 0,
+   "dnfs": 11,
+   "best": 13,
+   "avg_finish": 17.5,
+   "avg_grid": 19.4
+  },
+  {
+   "code": "PER",
+   "name": "Sergio Pérez",
+   "team": "Cadillac",
+   "position": 24,
+   "points": 0.0,
+   "starts": 23,
+   "wins": 0,
+   "podiums": 0,
+   "poles": 0,
+   "laps_led": 0,
+   "dnfs": 6,
+   "best": 14,
+   "avg_finish": 16.5,
+   "avg_grid": 19.5
+  },
+  {
+   "code": "CAM",
+   "name": "Rafael Camara",
+   "team": "Haas F1 Team",
+   "position": 25,
+   "points": 0.0,
+   "starts": 4,
+   "wins": 0,
+   "podiums": 0,
+   "poles": 0,
+   "laps_led": 0,
+   "dnfs": 0,
+   "best": 15,
+   "avg_finish": 16.8,
+   "avg_grid": 15.5
+  }
+ ],
+ "matrix": {
+  "ANT": {
+   "1": {
+    "p": 2,
+    "c": true,
+    "g": 2
+   },
+   "2": {
+    "p": 1,
+    "c": true,
+    "g": 1
+   },
+   "3": {
+    "p": 1,
+    "c": true,
+    "g": 1
+   },
+   "4": {
+    "p": 1,
+    "c": true,
+    "g": 1
+   },
+   "5": {
+    "p": 1,
+    "c": true,
+    "g": 2
+   },
+   "6": {
+    "p": 1,
+    "c": true,
+    "g": 1
+   },
+   "7": {
+    "p": 16,
+    "c": false,
+    "g": 3
+   },
+   "8": {
+    "p": 3,
+    "c": true,
+    "g": 4
+   },
+   "9": {
+    "p": 15,
+    "c": true,
+    "g": 1
+   },
+   "10": {
+    "p": 1,
+    "c": true,
+    "g": 1
+   },
+   "11": {
+    "p": 3,
+    "c": true,
+    "g": 7
+   },
+   "12": {
+    "p": 2,
+    "c": true,
+    "g": 3
+   },
+   "13": {
+    "p": 1,
+    "c": true,
+    "g": 19
+   },
+   "14": {
+    "p": 1,
+    "c": true,
+    "g": 2
+   },
+   "15": {
+    "p": 5,
+    "c": true,
+    "g": 16
+   },
+   "16": {
+    "p": 2,
+    "c": true,
+    "g": 3
+   },
+   "17": {
+    "p": 3,
+    "c": true,
+    "g": 4
+   },
+   "18": {
+    "p": 1,
+    "c": true,
+    "g": 1
+   },
+   "19": {
+    "p": 3,
+    "c": true,
+    "g": 4
+   },
+   "20": {
+    "p": 5,
+    "c": true,
+    "g": 2
+   },
+   "21": {
+    "p": 4,
+    "c": true,
+    "g": 6
+   },
+   "22": {
+    "p": 1,
+    "c": true,
+    "g": 2
+   },
+   "23": {
+    "p": 3,
+    "c": true,
+    "g": 2
+   }
+  },
+  "VER": {
+   "1": {
+    "p": 6,
+    "c": true,
+    "g": 20
+   },
+   "2": {
+    "p": 16,
+    "c": false,
+    "g": 8
+   },
+   "3": {
+    "p": 8,
+    "c": true,
+    "g": 11
+   },
+   "4": {
+    "p": 5,
+    "c": true,
+    "g": 2
+   },
+   "5": {
+    "p": 3,
+    "c": true,
+    "g": 6
+   },
+   "6": {
+    "p": 22,
+    "c": false,
+    "g": 2
+   },
+   "7": {
+    "p": 4,
+    "c": true,
+    "g": 5
+   },
+   "8": {
+    "p": 2,
+    "c": true,
+    "g": 5
+   },
+   "9": {
+    "p": 20,
+    "c": false,
+    "g": 7
+   },
+   "10": {
+    "p": 3,
+    "c": true,
+    "g": 2
+   },
+   "11": {
+    "p": 2,
+    "c": true,
+    "g": 4
+   },
+   "12": {
+    "p": 22,
+    "c": false,
+    "g": 7
+   },
+   "13": {
+    "p": 3,
+    "c": true,
+    "g": 5
+   },
+   "14": {
+    "p": 2,
+    "c": true,
+    "g": 3
+   },
+   "15": {
+    "p": 2,
+    "c": true,
+    "g": 8
+   },
+   "16": {
+    "p": 1,
+    "c": true,
+    "g": 1
+   },
+   "17": {
+    "p": 1,
+    "c": true,
+    "g": 1
+   },
+   "18": {
+    "p": 3,
+    "c": true,
+    "g": 2
+   },
+   "19": {
+    "p": 1,
+    "c": true,
+    "g": 5
+   },
+   "20": {
+    "p": 2,
+    "c": true,
+    "g": 21
+   },
+   "21": {
+    "p": 1,
+    "c": true,
+    "g": 1
+   },
+   "22": {
+    "p": 4,
+    "c": true,
+    "g": 6
+   },
+   "23": {
+    "p": 1,
+    "c": true,
+    "g": 4
+   }
+  },
+  "RUS": {
+   "1": {
+    "p": 1,
+    "c": true,
+    "g": 1
+   },
+   "2": {
+    "p": 2,
+    "c": true,
+    "g": 2
+   },
+   "3": {
+    "p": 4,
+    "c": true,
+    "g": 2
+   },
+   "4": {
+    "p": 4,
+    "c": true,
+    "g": 5
+   },
+   "5": {
+    "p": 19,
+    "c": false,
+    "g": 1
+   },
+   "6": {
+    "p": 12,
+    "c": true,
+    "g": 6
+   },
+   "7": {
+    "p": 2,
+    "c": true,
+    "g": 1
+   },
+   "8": {
+    "p": 1,
+    "c": true,
+    "g": 1
+   },
+   "9": {
+    "p": 2,
+    "c": true,
+    "g": 4
+   },
+   "10": {
+    "p": 22,
+    "c": false,
+    "g": 3
+   },
+   "11": {
+    "p": 7,
+    "c": true,
+    "g": 6
+   },
+   "12": {
+    "p": 3,
+    "c": true,
+    "g": 2
+   },
+   "13": {
+    "p": 2,
+    "c": true,
+    "g": 2
+   },
+   "14": {
+    "p": 5,
+    "c": true,
+    "g": 6
+   },
+   "15": {
+    "p": 1,
+    "c": true,
+    "g": 1
+   },
+   "16": {
+    "p": 20,
+    "c": false,
+    "g": 7
+   },
+   "17": {
+    "p": 9,
+    "c": true,
+    "g": 19
+   },
+   "18": {
+    "p": 8,
+    "c": true,
+    "g": 6
+   },
+   "19": {
+    "p": 6,
+    "c": true,
+    "g": 2
+   },
+   "20": {
+    "p": 4,
+    "c": true,
+    "g": 7
+   },
+   "21": {
+    "p": 9,
+    "c": true,
+    "g": 2
+   },
+   "22": {
+    "p": 2,
+    "c": true,
+    "g": 1
+   },
+   "23": {
+    "p": 4,
+    "c": true,
+    "g": 3
+   }
+  },
+  "NOR": {
+   "1": {
+    "p": 5,
+    "c": true,
+    "g": 6
+   },
+   "2": {
+    "p": 20,
+    "c": false,
+    "g": null,
+    "dns": true
+   },
+   "3": {
+    "p": 5,
+    "c": true,
+    "g": 5
+   },
+   "4": {
+    "p": 2,
+    "c": true,
+    "g": 4
+   },
+   "5": {
+    "p": 18,
+    "c": false,
+    "g": 3
+   },
+   "6": {
+    "p": 19,
+    "c": false,
+    "g": 8
+   },
+   "7": {
+    "p": 3,
+    "c": true,
+    "g": 4
+   },
+   "8": {
+    "p": 7,
+    "c": true,
+    "g": 6
+   },
+   "9": {
+    "p": 4,
+    "c": true,
+    "g": 6
+   },
+   "10": {
+    "p": 7,
+    "c": true,
+    "g": 13
+   },
+   "11": {
+    "p": 1,
+    "c": true,
+    "g": 1
+   },
+   "12": {
+    "p": 1,
+    "c": true,
+    "g": 1
+   },
+   "13": {
+    "p": 4,
+    "c": true,
+    "g": 8
+   },
+   "14": {
+    "p": 3,
+    "c": true,
+    "g": 1
+   },
+   "15": {
+    "p": 19,
+    "c": false,
+    "g": 5
+   },
+   "16": {
+    "p": 9,
+    "c": true,
+    "g": 5
+   },
+   "17": {
+    "p": 4,
+    "c": true,
+    "g": 5
+   },
+   "18": {
+    "p": 5,
+    "c": true,
+    "g": 8
+   },
+   "19": {
+    "p": 5,
+    "c": true,
+    "g": 6
+   },
+   "20": {
+    "p": 1,
+    "c": true,
+    "g": 1
+   },
+   "21": {
+    "p": 2,
+    "c": true,
+    "g": 3
+   },
+   "22": {
+    "p": 5,
+    "c": true,
+    "g": 3
+   },
+   "23": {
+    "p": 5,
+    "c": true,
+    "g": 7
+   }
+  },
+  "HAM": {
+   "1": {
+    "p": 4,
+    "c": true,
+    "g": 7
+   },
+   "2": {
+    "p": 3,
+    "c": true,
+    "g": 3
+   },
+   "3": {
+    "p": 6,
+    "c": true,
+    "g": 6
+   },
+   "4": {
+    "p": 6,
+    "c": true,
+    "g": 6
+   },
+   "5": {
+    "p": 2,
+    "c": true,
+    "g": 5
+   },
+   "6": {
+    "p": 2,
+    "c": true,
+    "g": 3
+   },
+   "7": {
+    "p": 1,
+    "c": true,
+    "g": 2
+   },
+   "8": {
+    "p": 5,
+    "c": true,
+    "g": 3
+   },
+   "9": {
+    "p": 3,
+    "c": true,
+    "g": 3
+   },
+   "10": {
+    "p": 4,
+    "c": true,
+    "g": 5
+   },
+   "11": {
+    "p": 5,
+    "c": true,
+    "g": 5
+   },
+   "12": {
+    "p": 4,
+    "c": true,
+    "g": 5
+   },
+   "13": {
+    "p": 6,
+    "c": true,
+    "g": 4
+   },
+   "14": {
+    "p": 22,
+    "c": false,
+    "g": 4
+   },
+   "15": {
+    "p": 6,
+    "c": true,
+    "g": 6
+   },
+   "16": {
+    "p": 3,
+    "c": true,
+    "g": 2
+   },
+   "17": {
+    "p": 6,
+    "c": true,
+    "g": 3
+   },
+   "18": {
+    "p": 4,
+    "c": true,
+    "g": 5
+   },
+   "19": {
+    "p": 2,
+    "c": true,
+    "g": 1
+   },
+   "20": {
+    "p": 9,
+    "c": true,
+    "g": 20
+   },
+   "21": {
+    "p": 7,
+    "c": true,
+    "g": 11
+   },
+   "22": {
+    "p": 6,
+    "c": true,
+    "g": 9
+   },
+   "23": {
+    "p": 6,
+    "c": true,
+    "g": 6
+   }
+  },
+  "LEC": {
+   "1": {
+    "p": 3,
+    "c": true,
+    "g": 4
+   },
+   "2": {
+    "p": 4,
+    "c": true,
+    "g": 4
+   },
+   "3": {
+    "p": 3,
+    "c": true,
+    "g": 4
+   },
+   "4": {
+    "p": 8,
+    "c": true,
+    "g": 3
+   },
+   "5": {
+    "p": 4,
+    "c": true,
+    "g": 8
+   },
+   "6": {
+    "p": 17,
+    "c": false,
+    "g": 4
+   },
+   "7": {
+    "p": 15,
+    "c": false,
+    "g": 10
+   },
+   "8": {
+    "p": 8,
+    "c": true,
+    "g": 2
+   },
+   "9": {
+    "p": 1,
+    "c": true,
+    "g": 2
+   },
+   "10": {
+    "p": 2,
+    "c": true,
+    "g": 4
+   },
+   "11": {
+    "p": 4,
+    "c": true,
+    "g": 2
+   },
+   "12": {
+    "p": 5,
+    "c": true,
+    "g": 6
+   },
+   "13": {
+    "p": 22,
+    "c": false,
+    "g": 3
+   },
+   "14": {
+    "p": 4,
+    "c": true,
+    "g": 5
+   },
+   "15": {
+    "p": 4,
+    "c": true,
+    "g": 2
+   },
+   "16": {
+    "p": 4,
+    "c": true,
+    "g": 4
+   },
+   "17": {
+    "p": 2,
+    "c": true,
+    "g": 2
+   },
+   "18": {
+    "p": 2,
+    "c": true,
+    "g": 4
+   },
+   "19": {
+    "p": 4,
+    "c": true,
+    "g": 3
+   },
+   "20": {
+    "p": 8,
+    "c": true,
+    "g": 14
+   },
+   "21": {
+    "p": 10,
+    "c": true,
+    "g": 10
+   },
+   "22": {
+    "p": 7,
+    "c": true,
+    "g": 7
+   },
+   "23": {
+    "p": 7,
+    "c": true,
+    "g": 8
+   }
+  },
+  "PIA": {
+   "1": {
+    "p": 21,
+    "c": false,
+    "g": null,
+    "dns": true
+   },
+   "2": {
+    "p": 19,
+    "c": false,
+    "g": null,
+    "dns": true
+   },
+   "3": {
+    "p": 2,
+    "c": true,
+    "g": 3
+   },
+   "4": {
+    "p": 3,
+    "c": true,
+    "g": 7
+   },
+   "5": {
+    "p": 11,
+    "c": true,
+    "g": 4
+   },
+   "6": {
+    "p": 5,
+    "c": true,
+    "g": 7
+   },
+   "7": {
+    "p": 5,
+    "c": true,
+    "g": 7
+   },
+   "8": {
+    "p": 4,
+    "c": true,
+    "g": 7
+   },
+   "9": {
+    "p": 11,
+    "c": true,
+    "g": 8
+   },
+   "10": {
+    "p": 5,
+    "c": true,
+    "g": 6
+   },
+   "11": {
+    "p": 20,
+    "c": false,
+    "g": 3
+   },
+   "12": {
+    "p": 6,
+    "c": true,
+    "g": 4
+   },
+   "13": {
+    "p": 5,
+    "c": true,
+    "g": 6
+   },
+   "14": {
+    "p": 8,
+    "c": true,
+    "g": 7
+   },
+   "15": {
+    "p": 13,
+    "c": true,
+    "g": 3
+   },
+   "16": {
+    "p": 6,
+    "c": true,
+    "g": 6
+   },
+   "17": {
+    "p": 5,
+    "c": true,
+    "g": 6
+   },
+   "18": {
+    "p": 7,
+    "c": true,
+    "g": 7
+   },
+   "19": {
+    "p": 13,
+    "c": true,
+    "g": 12
+   },
+   "20": {
+    "p": 6,
+    "c": true,
+    "g": 10
+   },
+   "21": {
+    "p": 3,
+    "c": true,
+    "g": 17
+   },
+   "22": {
+    "p": 3,
+    "c": true,
+    "g": 4
+   },
+   "23": {
+    "p": 2,
+    "c": true,
+    "g": 5
+   }
+  },
+  "HAD": {
+   "1": {
+    "p": 20,
+    "c": false,
+    "g": 3
+   },
+   "2": {
+    "p": 8,
+    "c": true,
+    "g": 9
+   },
+   "3": {
+    "p": 12,
+    "c": true,
+    "g": 8
+   },
+   "4": {
+    "p": 22,
+    "c": false,
+    "g": 22
+   },
+   "5": {
+    "p": 5,
+    "c": true,
+    "g": 7
+   },
+   "6": {
+    "p": 4,
+    "c": true,
+    "g": 5
+   },
+   "7": {
+    "p": 6,
+    "c": true,
+    "g": 6
+   },
+   "8": {
+    "p": 6,
+    "c": true,
+    "g": 8
+   },
+   "9": {
+    "p": 5,
+    "c": true,
+    "g": 5
+   },
+   "10": {
+    "p": 6,
+    "c": true,
+    "g": 21
+   },
+   "11": {
+    "p": 6,
+    "c": true,
+    "g": 8
+   },
+   "15": {
+    "p": 3,
+    "c": true,
+    "g": 4
+   },
+   "16": {
+    "p": 5,
+    "c": true,
+    "g": 8
+   },
+   "17": {
+    "p": 10,
+    "c": true,
+    "g": 22
+   },
+   "18": {
+    "p": 6,
+    "c": true,
+    "g": 3
+   },
+   "19": {
+    "p": 9,
+    "c": true,
+    "g": 7
+   },
+   "20": {
+    "p": 3,
+    "c": true,
+    "g": 5
+   },
+   "21": {
+    "p": 15,
+    "c": true,
+    "g": 4
+   },
+   "22": {
+    "p": 8,
+    "c": true,
+    "g": 5
+   },
+   "23": {
+    "p": 8,
+    "c": true,
+    "g": 1
+   }
+  },
+  "LAW": {
+   "1": {
+    "p": 13,
+    "c": true,
+    "g": 8
+   },
+   "2": {
+    "p": 7,
+    "c": true,
+    "g": 14
+   },
+   "3": {
+    "p": 9,
+    "c": true,
+    "g": 14
+   },
+   "4": {
+    "p": 20,
+    "c": false,
+    "g": 11
+   },
+   "5": {
+    "p": 7,
+    "c": true,
+    "g": 12
+   },
+   "6": {
+    "p": 6,
+    "c": true,
+    "g": 10
+   },
+   "7": {
+    "p": 8,
+    "c": true,
+    "g": 8
+   },
+   "8": {
+    "p": 9,
+    "c": true,
+    "g": 9
+   },
+   "9": {
+    "p": 6,
+    "c": true,
+    "g": 10
+   },
+   "10": {
+    "p": 12,
+    "c": true,
+    "g": 9
+   },
+   "11": {
+    "p": 8,
+    "c": true,
+    "g": 11
+   },
+   "12": {
+    "p": 7,
+    "c": true,
+    "g": 8
+   },
+   "13": {
+    "p": 14,
+    "c": true,
+    "g": 22
+   },
+   "14": {
+    "p": 6,
+    "c": true,
+    "g": 8
+   },
+   "15": {
+    "p": 12,
+    "c": true,
+    "g": 11
+   },
+   "16": {
+    "p": 7,
+    "c": true,
+    "g": 11
+   },
+   "17": {
+    "p": 7,
+    "c": true,
+    "g": 8
+   },
+   "18": {
+    "p": 9,
+    "c": true,
+    "g": 9
+   },
+   "19": {
+    "p": 7,
+    "c": true,
+    "g": 22
+   },
+   "20": {
+    "p": 7,
+    "c": true,
+    "g": 3
+   },
+   "21": {
+    "p": 14,
+    "c": true,
+    "g": 7
+   },
+   "22": {
+    "p": 9,
+    "c": true,
+    "g": 10
+   },
+   "23": {
+    "p": 13,
+    "c": true,
+    "g": 10
+   }
+  },
+  "GAS": {
+   "1": {
+    "p": 10,
+    "c": true,
+    "g": 14
+   },
+   "2": {
+    "p": 6,
+    "c": true,
+    "g": 7
+   },
+   "3": {
+    "p": 7,
+    "c": true,
+    "g": 7
+   },
+   "4": {
+    "p": 21,
+    "c": false,
+    "g": 9
+   },
+   "5": {
+    "p": 8,
+    "c": true,
+    "g": 14
+   },
+   "6": {
+    "p": 3,
+    "c": true,
+    "g": 9
+   },
+   "7": {
+    "p": 7,
+    "c": true,
+    "g": 14
+   },
+   "8": {
+    "p": 13,
+    "c": true,
+    "g": 11
+   },
+   "9": {
+    "p": 10,
+    "c": true,
+    "g": 15
+   },
+   "10": {
+    "p": 11,
+    "c": true,
+    "g": 10
+   },
+   "11": {
+    "p": 12,
+    "c": true,
+    "g": 12
+   },
+   "12": {
+    "p": 10,
+    "c": true,
+    "g": 11
+   },
+   "13": {
+    "p": 7,
+    "c": true,
+    "g": 1
+   },
+   "14": {
+    "p": 12,
+    "c": true,
+    "g": 14
+   },
+   "15": {
+    "p": 18,
+    "c": false,
+    "g": 7
+   },
+   "16": {
+    "p": 16,
+    "c": true,
+    "g": 9
+   },
+   "17": {
+    "p": 11,
+    "c": true,
+    "g": 7
+   },
+   "18": {
+    "p": 10,
+    "c": true,
+    "g": 10
+   },
+   "19": {
+    "p": 17,
+    "c": true,
+    "g": 9
+   },
+   "20": {
+    "p": 14,
+    "c": true,
+    "g": 15
+   },
+   "21": {
+    "p": 5,
+    "c": true,
+    "g": 8
+   },
+   "22": {
+    "p": 14,
+    "c": true,
+    "g": 12
+   },
+   "23": {
+    "p": 9,
+    "c": true,
+    "g": 11
+   }
+  },
+  "LIN": {
+   "1": {
+    "p": 8,
+    "c": true,
+    "g": 9
+   },
+   "2": {
+    "p": 12,
+    "c": true,
+    "g": 15
+   },
+   "3": {
+    "p": 14,
+    "c": true,
+    "g": 10
+   },
+   "4": {
+    "p": 14,
+    "c": true,
+    "g": 16
+   },
+   "5": {
+    "p": 22,
+    "c": false,
+    "g": null,
+    "dns": true
+   },
+   "6": {
+    "p": 7,
+    "c": true,
+    "g": 15
+   },
+   "7": {
+    "p": 9,
+    "c": true,
+    "g": 11
+   },
+   "8": {
+    "p": 10,
+    "c": true,
+    "g": 10
+   },
+   "9": {
+    "p": 7,
+    "c": true,
+    "g": 9
+   },
+   "10": {
+    "p": 9,
+    "c": true,
+    "g": 7
+   },
+   "11": {
+    "p": 10,
+    "c": true,
+    "g": 9
+   },
+   "12": {
+    "p": 12,
+    "c": true,
+    "g": 10
+   },
+   "13": {
+    "p": 8,
+    "c": true,
+    "g": 9
+   },
+   "14": {
+    "p": 9,
+    "c": true,
+    "g": 10
+   },
+   "15": {
+    "p": 7,
+    "c": true,
+    "g": 15
+   },
+   "16": {
+    "p": 10,
+    "c": true,
+    "g": 22
+   },
+   "17": {
+    "p": 15,
+    "c": true,
+    "g": 9
+   },
+   "18": {
+    "p": 12,
+    "c": true,
+    "g": 14
+   },
+   "19": {
+    "p": 18,
+    "c": false,
+    "g": 8
+   },
+   "20": {
+    "p": 11,
+    "c": true,
+    "g": 18
+   },
+   "21": {
+    "p": 20,
+    "c": false,
+    "g": 5
+   },
+   "22": {
+    "p": 22,
+    "c": false,
+    "g": 8
+   },
+   "23": {
+    "p": 22,
+    "c": false,
+    "g": 9
+   }
+  },
+  "COL": {
+   "1": {
+    "p": 14,
+    "c": true,
+    "g": 16
+   },
+   "2": {
+    "p": 10,
+    "c": true,
+    "g": 12
+   },
+   "3": {
+    "p": 16,
+    "c": true,
+    "g": 15
+   },
+   "4": {
+    "p": 7,
+    "c": true,
+    "g": 8
+   },
+   "5": {
+    "p": 6,
+    "c": true,
+    "g": 10
+   },
+   "6": {
+    "p": 14,
+    "c": true,
+    "g": 14
+   },
+   "7": {
+    "p": 10,
+    "c": true,
+    "g": 13
+   },
+   "8": {
+    "p": 15,
+    "c": true,
+    "g": 16
+   },
+   "9": {
+    "p": 9,
+    "c": true,
+    "g": 19
+   },
+   "10": {
+    "p": 10,
+    "c": true,
+    "g": 11
+   },
+   "11": {
+    "p": 15,
+    "c": true,
+    "g": 13
+   },
+   "12": {
+    "p": 14,
+    "c": true,
+    "g": 14
+   },
+   "13": {
+    "p": 9,
+    "c": true,
+    "g": 7
+   },
+   "14": {
+    "p": 7,
+    "c": true,
+    "g": 9
+   },
+   "15": {
+    "p": 17,
+    "c": false,
+    "g": 9
+   },
+   "16": {
+    "p": 13,
+    "c": true,
+    "g": 21
+   },
+   "17": {
+    "p": 21,
+    "c": false,
+    "g": 15
+   },
+   "18": {
+    "p": 21,
+    "c": false,
+    "g": 20
+   },
+   "19": {
+    "p": 15,
+    "c": true,
+    "g": 11
+   },
+   "20": {
+    "p": 13,
+    "c": true,
+    "g": 13
+   },
+   "21": {
+    "p": 6,
+    "c": true,
+    "g": 9
+   },
+   "22": {
+    "p": 13,
+    "c": true,
+    "g": 14
+   },
+   "23": {
+    "p": 11,
+    "c": true,
+    "g": 13
+   }
+  },
+  "BEA": {
+   "1": {
+    "p": 7,
+    "c": true,
+    "g": 12
+   },
+   "2": {
+    "p": 5,
+    "c": true,
+    "g": 10
+   },
+   "3": {
+    "p": 22,
+    "c": false,
+    "g": 18
+   },
+   "4": {
+    "p": 11,
+    "c": true,
+    "g": 12
+   },
+   "5": {
+    "p": 10,
+    "c": true,
+    "g": 16
+   },
+   "6": {
+    "p": 20,
+    "c": false,
+    "g": 19
+   },
+   "7": {
+    "p": 17,
+    "c": false,
+    "g": 15
+   },
+   "8": {
+    "p": 14,
+    "c": true,
+    "g": 13
+   },
+   "9": {
+    "p": 12,
+    "c": true,
+    "g": 13
+   },
+   "10": {
+    "p": 14,
+    "c": true,
+    "g": 14
+   },
+   "11": {
+    "p": 19,
+    "c": true,
+    "g": 17
+   },
+   "12": {
+    "p": 21,
+    "c": false,
+    "g": 20
+   },
+   "13": {
+    "p": 15,
+    "c": true,
+    "g": 11
+   },
+   "14": {
+    "p": 16,
+    "c": true,
+    "g": 22
+   },
+   "15": {
+    "p": 9,
+    "c": true,
+    "g": 10
+   },
+   "16": {
+    "p": 14,
+    "c": true,
+    "g": 16
+   },
+   "17": {
+    "p": 12,
+    "c": true,
+    "g": 11
+   },
+   "18": {
+    "p": 22,
+    "c": false,
+    "g": 13
+   },
+   "19": {
+    "p": 19,
+    "c": false,
+    "g": 14
+   },
+   "20": {
+    "p": 17,
+    "c": true,
+    "g": 6
+   },
+   "21": {
+    "p": 13,
+    "c": true,
+    "g": 22
+   },
+   "22": {
+    "p": 11,
+    "c": true,
+    "g": 11
+   },
+   "23": {
+    "p": 10,
+    "c": true,
+    "g": 14
+   }
+  },
+  "BOR": {
+   "1": {
+    "p": 9,
+    "c": true,
+    "g": 10
+   },
+   "2": {
+    "p": 21,
+    "c": false,
+    "g": null,
+    "dns": true
+   },
+   "3": {
+    "p": 13,
+    "c": true,
+    "g": 9
+   },
+   "4": {
+    "p": 12,
+    "c": true,
+    "g": 21
+   },
+   "5": {
+    "p": 13,
+    "c": true,
+    "g": 13
+   },
+   "6": {
+    "p": 11,
+    "c": true,
+    "g": 16
+   },
+   "7": {
+    "p": 11,
+    "c": true,
+    "g": 12
+   },
+   "8": {
+    "p": 11,
+    "c": true,
+    "g": 12
+   },
+   "9": {
+    "p": 8,
+    "c": true,
+    "g": 11
+   },
+   "10": {
+    "p": 8,
+    "c": true,
+    "g": 8
+   },
+   "11": {
+    "p": 11,
+    "c": true,
+    "g": 14
+   },
+   "12": {
+    "p": 13,
+    "c": true,
+    "g": 9
+   },
+   "13": {
+    "p": 11,
+    "c": true,
+    "g": 10
+   },
+   "14": {
+    "p": 13,
+    "c": true,
+    "g": 12
+   },
+   "15": {
+    "p": 15,
+    "c": true,
+    "g": 17
+   },
+   "16": {
+    "p": 18,
+    "c": true,
+    "g": 10
+   },
+   "17": {
+    "p": 22,
+    "c": false,
+    "g": 14
+   },
+   "18": {
+    "p": 13,
+    "c": true,
+    "g": 21
+   },
+   "19": {
+    "p": 8,
+    "c": true,
+    "g": 13
+   },
+   "20": {
+    "p": 16,
+    "c": true,
+    "g": 19
+   },
+   "21": {
+    "p": 12,
+    "c": true,
+    "g": 13
+   },
+   "22": {
+    "p": 10,
+    "c": true,
+    "g": 13
+   },
+   "23": {
+    "p": 20,
+    "c": false,
+    "g": 16
+   }
+  },
+  "HUL": {
+   "1": {
+    "p": 22,
+    "c": false,
+    "g": null,
+    "dns": true
+   },
+   "2": {
+    "p": 11,
+    "c": true,
+    "g": 11
+   },
+   "3": {
+    "p": 11,
+    "c": true,
+    "g": 13
+   },
+   "4": {
+    "p": 19,
+    "c": false,
+    "g": 10
+   },
+   "5": {
+    "p": 12,
+    "c": true,
+    "g": 11
+   },
+   "6": {
+    "p": 13,
+    "c": true,
+    "g": 13
+   },
+   "7": {
+    "p": 20,
+    "c": false,
+    "g": 9
+   },
+   "8": {
+    "p": 12,
+    "c": true,
+    "g": 14
+   },
+   "9": {
+    "p": 22,
+    "c": false,
+    "g": 12
+   },
+   "10": {
+    "p": 13,
+    "c": true,
+    "g": 12
+   },
+   "11": {
+    "p": 9,
+    "c": true,
+    "g": 10
+   },
+   "12": {
+    "p": 8,
+    "c": true,
+    "g": 13
+   },
+   "13": {
+    "p": 12,
+    "c": true,
+    "g": 12
+   },
+   "14": {
+    "p": 10,
+    "c": true,
+    "g": 11
+   },
+   "15": {
+    "p": 11,
+    "c": true,
+    "g": 18
+   },
+   "16": {
+    "p": 11,
+    "c": true,
+    "g": 15
+   },
+   "17": {
+    "p": 8,
+    "c": true,
+    "g": 10
+   },
+   "18": {
+    "p": 11,
+    "c": true,
+    "g": 11
+   },
+   "19": {
+    "p": 14,
+    "c": true,
+    "g": 10
+   },
+   "20": {
+    "p": 10,
+    "c": true,
+    "g": 4
+   },
+   "21": {
+    "p": 11,
+    "c": true,
+    "g": 12
+   },
+   "22": {
+    "p": 12,
+    "c": true,
+    "g": 15
+   },
+   "23": {
+    "p": 12,
+    "c": true,
+    "g": 12
+   }
+  },
+  "SAI": {
+   "1": {
+    "p": 15,
+    "c": true,
+    "g": 21
+   },
+   "2": {
+    "p": 9,
+    "c": true,
+    "g": 17
+   },
+   "3": {
+    "p": 15,
+    "c": true,
+    "g": 16
+   },
+   "4": {
+    "p": 9,
+    "c": true,
+    "g": 13
+   },
+   "5": {
+    "p": 9,
+    "c": true,
+    "g": 15
+   },
+   "6": {
+    "p": 16,
+    "c": false,
+    "g": 12
+   },
+   "7": {
+    "p": 12,
+    "c": true,
+    "g": 16
+   },
+   "8": {
+    "p": 20,
+    "c": false,
+    "g": 17
+   },
+   "9": {
+    "p": 17,
+    "c": true,
+    "g": 14
+   },
+   "10": {
+    "p": 16,
+    "c": true,
+    "g": 19
+   },
+   "11": {
+    "p": 18,
+    "c": true,
+    "g": 18
+   },
+   "12": {
+    "p": 16,
+    "c": true,
+    "g": 17
+   },
+   "13": {
+    "p": 13,
+    "c": true,
+    "g": 13
+   },
+   "14": {
+    "p": 19,
+    "c": false,
+    "g": 20
+   },
+   "15": {
+    "p": 10,
+    "c": true,
+    "g": 14
+   },
+   "16": {
+    "p": 17,
+    "c": true,
+    "g": 13
+   },
+   "17": {
+    "p": 14,
+    "c": true,
+    "g": 13
+   },
+   "18": {
+    "p": 18,
+    "c": true,
+    "g": 16
+   },
+   "19": {
+    "p": 12,
+    "c": true,
+    "g": 15
+   },
+   "20": {
+    "p": 19,
+    "c": true,
+    "g": 12
+   },
+   "21": {
+    "p": 8,
+    "c": true,
+    "g": 20
+   },
+   "22": {
+    "p": 15,
+    "c": true,
+    "g": 16
+   },
+   "23": {
+    "p": 14,
+    "c": true,
+    "g": 15
+   }
+  },
+  "OCO": {
+   "1": {
+    "p": 11,
+    "c": true,
+    "g": 13
+   },
+   "2": {
+    "p": 14,
+    "c": true,
+    "g": 13
+   },
+   "3": {
+    "p": 10,
+    "c": true,
+    "g": 12
+   },
+   "4": {
+    "p": 13,
+    "c": true,
+    "g": 14
+   },
+   "5": {
+    "p": 14,
+    "c": true,
+    "g": 17
+   },
+   "6": {
+    "p": 9,
+    "c": true,
+    "g": 17
+   },
+   "7": {
+    "p": 13,
+    "c": true,
+    "g": 17
+   },
+   "8": {
+    "p": 16,
+    "c": true,
+    "g": 15
+   },
+   "9": {
+    "p": 13,
+    "c": true,
+    "g": 17
+   },
+   "10": {
+    "p": 17,
+    "c": true,
+    "g": 16
+   },
+   "11": {
+    "p": 16,
+    "c": true,
+    "g": 15
+   },
+   "12": {
+    "p": 19,
+    "c": false,
+    "g": 15
+   },
+   "13": {
+    "p": 16,
+    "c": true,
+    "g": 14
+   },
+   "14": {
+    "p": 11,
+    "c": true,
+    "g": 13
+   },
+   "15": {
+    "p": 8,
+    "c": true,
+    "g": 13
+   },
+   "16": {
+    "p": 15,
+    "c": true,
+    "g": 17
+   },
+   "17": {
+    "p": 13,
+    "c": true,
+    "g": 12
+   },
+   "18": {
+    "p": 14,
+    "c": true,
+    "g": 15
+   }
+  },
+  "ALO": {
+   "1": {
+    "p": 18,
+    "c": false,
+    "g": 17
+   },
+   "2": {
+    "p": 17,
+    "c": false,
+    "g": 18
+   },
+   "3": {
+    "p": 18,
+    "c": true,
+    "g": 21
+   },
+   "4": {
+    "p": 15,
+    "c": true,
+    "g": 17
+   },
+   "5": {
+    "p": 20,
+    "c": false,
+    "g": 19
+   },
+   "6": {
+    "p": 10,
+    "c": true,
+    "g": 21
+   },
+   "7": {
+    "p": 19,
+    "c": false,
+    "g": 22
+   },
+   "8": {
+    "p": 18,
+    "c": true,
+    "g": 21
+   },
+   "9": {
+    "p": 18,
+    "c": true,
+    "g": 21
+   },
+   "10": {
+    "p": 19,
+    "c": true,
+    "g": 22
+   },
+   "11": {
+    "p": 14,
+    "c": true,
+    "g": 16
+   },
+   "12": {
+    "p": 9,
+    "c": true,
+    "g": 18
+   },
+   "13": {
+    "p": 21,
+    "c": false,
+    "g": 21
+   },
+   "14": {
+    "p": 17,
+    "c": true,
+    "g": 17
+   },
+   "15": {
+    "p": 21,
+    "c": false,
+    "g": 21
+   },
+   "16": {
+    "p": 8,
+    "c": true,
+    "g": 12
+   },
+   "17": {
+    "p": 16,
+    "c": true,
+    "g": 20
+   },
+   "18": {
+    "p": 16,
+    "c": true,
+    "g": 12
+   },
+   "19": {
+    "p": 22,
+    "c": false,
+    "g": 17
+   },
+   "20": {
+    "p": 12,
+    "c": true,
+    "g": 8
+   },
+   "21": {
+    "p": 19,
+    "c": false,
+    "g": 18
+   },
+   "22": {
+    "p": 20,
+    "c": false,
+    "g": 19
+   },
+   "23": {
+    "p": 16,
+    "c": true,
+    "g": 19
+   }
+  },
+  "ALB": {
+   "1": {
+    "p": 12,
+    "c": true,
+    "g": 15
+   },
+   "2": {
+    "p": 22,
+    "c": false,
+    "g": null,
+    "dns": true
+   },
+   "3": {
+    "p": 20,
+    "c": true,
+    "g": 17
+   },
+   "4": {
+    "p": 10,
+    "c": true,
+    "g": 15
+   },
+   "5": {
+    "p": 21,
+    "c": false,
+    "g": 18
+   },
+   "6": {
+    "p": 8,
+    "c": true,
+    "g": 11
+   },
+   "7": {
+    "p": 18,
+    "c": true,
+    "g": 18
+   },
+   "8": {
+    "p": 17,
+    "c": true,
+    "g": 18
+   },
+   "9": {
+    "p": 21,
+    "c": false,
+    "g": 16
+   },
+   "10": {
+    "p": 15,
+    "c": true,
+    "g": 15
+   },
+   "11": {
+    "p": 17,
+    "c": true,
+    "g": 19
+   },
+   "12": {
+    "p": 17,
+    "c": false,
+    "g": 16
+   },
+   "13": {
+    "p": 17,
+    "c": true,
+    "g": 20
+   },
+   "14": {
+    "p": 15,
+    "c": true,
+    "g": 16
+   },
+   "15": {
+    "p": 20,
+    "c": false,
+    "g": 12
+   },
+   "16": {
+    "p": 21,
+    "c": false,
+    "g": 18
+   },
+   "17": {
+    "p": 18,
+    "c": false,
+    "g": 16
+   },
+   "18": {
+    "p": 17,
+    "c": true,
+    "g": 17
+   },
+   "19": {
+    "p": 11,
+    "c": true,
+    "g": 16
+   },
+   "20": {
+    "p": 15,
+    "c": true,
+    "g": 9
+   },
+   "21": {
+    "p": 22,
+    "c": false,
+    "g": null,
+    "dns": true
+   },
+   "22": {
+    "p": 17,
+    "c": true,
+    "g": 17
+   },
+   "23": {
+    "p": 17,
+    "c": true,
+    "g": 17
+   }
+  },
+  "TSU": {
+   "12": {
+    "p": 11,
+    "c": true,
+    "g": 12
+   },
+   "13": {
+    "p": 10,
+    "c": true,
+    "g": 15
+   },
+   "14": {
+    "p": 14,
+    "c": true,
+    "g": 15
+   }
+  },
+  "HIR": {
+   "19": {
+    "p": 10,
+    "c": true,
+    "g": 18
+   }
+  },
+  "STR": {
+   "1": {
+    "p": 17,
+    "c": true,
+    "g": 22
+   },
+   "2": {
+    "p": 18,
+    "c": false,
+    "g": 20
+   },
+   "3": {
+    "p": 21,
+    "c": false,
+    "g": 22
+   },
+   "4": {
+    "p": 17,
+    "c": true,
+    "g": 18
+   },
+   "5": {
+    "p": 15,
+    "c": true,
+    "g": 22
+   },
+   "6": {
+    "p": 18,
+    "c": false,
+    "g": 22
+   },
+   "7": {
+    "p": 22,
+    "c": false,
+    "g": 21
+   },
+   "8": {
+    "p": 19,
+    "c": false,
+    "g": 22
+   },
+   "9": {
+    "p": 19,
+    "c": true,
+    "g": 22
+   },
+   "10": {
+    "p": 20,
+    "c": false,
+    "g": 20
+   },
+   "11": {
+    "p": 13,
+    "c": true,
+    "g": 20
+   },
+   "12": {
+    "p": 20,
+    "c": false,
+    "g": 19
+   },
+   "13": {
+    "p": 20,
+    "c": false,
+    "g": 18
+   },
+   "14": {
+    "p": 21,
+    "c": false,
+    "g": 21
+   },
+   "15": {
+    "p": 22,
+    "c": false,
+    "g": 22
+   },
+   "16": {
+    "p": 12,
+    "c": true,
+    "g": 14
+   },
+   "17": {
+    "p": 20,
+    "c": false,
+    "g": 21
+   },
+   "18": {
+    "p": 15,
+    "c": true,
+    "g": 22
+   },
+   "19": {
+    "p": 21,
+    "c": false,
+    "g": 19
+   },
+   "20": {
+    "p": 21,
+    "c": false,
+    "g": 16
+   },
+   "21": {
+    "p": 17,
+    "c": true,
+    "g": 21
+   },
+   "22": {
+    "p": 21,
+    "c": false,
+    "g": 20
+   },
+   "23": {
+    "p": 18,
+    "c": true,
+    "g": 20
+   }
+  },
+  "BOT": {
+   "1": {
+    "p": 19,
+    "c": false,
+    "g": 19
+   },
+   "2": {
+    "p": 13,
+    "c": true,
+    "g": 19
+   },
+   "3": {
+    "p": 19,
+    "c": true,
+    "g": 20
+   },
+   "4": {
+    "p": 18,
+    "c": true,
+    "g": 19
+   },
+   "5": {
+    "p": 16,
+    "c": true,
+    "g": 21
+   },
+   "6": {
+    "p": 21,
+    "c": false,
+    "g": 20
+   },
+   "7": {
+    "p": 21,
+    "c": false,
+    "g": 20
+   },
+   "8": {
+    "p": 22,
+    "c": false,
+    "g": 20
+   },
+   "9": {
+    "p": 16,
+    "c": true,
+    "g": 18
+   },
+   "10": {
+    "p": 18,
+    "c": true,
+    "g": 17
+   },
+   "11": {
+    "p": 22,
+    "c": false,
+    "g": 21
+   },
+   "12": {
+    "p": 18,
+    "c": false,
+    "g": 21
+   },
+   "13": {
+    "p": 19,
+    "c": true,
+    "g": 16
+   },
+   "14": {
+    "p": 18,
+    "c": true,
+    "g": 19
+   },
+   "15": {
+    "p": 16,
+    "c": false,
+    "g": 19
+   },
+   "16": {
+    "p": 22,
+    "c": false,
+    "g": 19
+   },
+   "17": {
+    "p": 19,
+    "c": true,
+    "g": 18
+   },
+   "18": {
+    "p": 20,
+    "c": false,
+    "g": 19
+   },
+   "19": {
+    "p": 20,
+    "c": false,
+    "g": 21
+   },
+   "20": {
+    "p": 22,
+    "c": false,
+    "g": null,
+    "dns": true
+   },
+   "21": {
+    "p": 18,
+    "c": true,
+    "g": 19
+   },
+   "22": {
+    "p": 19,
+    "c": true,
+    "g": 21
+   },
+   "23": {
+    "p": 21,
+    "c": false,
+    "g": 21
+   }
+  },
+  "PER": {
+   "1": {
+    "p": 16,
+    "c": true,
+    "g": 18
+   },
+   "2": {
+    "p": 15,
+    "c": true,
+    "g": 21
+   },
+   "3": {
+    "p": 17,
+    "c": true,
+    "g": 19
+   },
+   "4": {
+    "p": 16,
+    "c": true,
+    "g": 20
+   },
+   "5": {
+    "p": 17,
+    "c": false,
+    "g": 20
+   },
+   "6": {
+    "p": 15,
+    "c": true,
+    "g": 18
+   },
+   "7": {
+    "p": 14,
+    "c": true,
+    "g": 19
+   },
+   "8": {
+    "p": 21,
+    "c": false,
+    "g": 19
+   },
+   "9": {
+    "p": 14,
+    "c": true,
+    "g": 20
+   },
+   "10": {
+    "p": 21,
+    "c": false,
+    "g": 18
+   },
+   "11": {
+    "p": 21,
+    "c": false,
+    "g": 22
+   },
+   "12": {
+    "p": 15,
+    "c": true,
+    "g": 22
+   },
+   "13": {
+    "p": 18,
+    "c": true,
+    "g": 17
+   },
+   "14": {
+    "p": 20,
+    "c": false,
+    "g": 18
+   },
+   "15": {
+    "p": 14,
+    "c": true,
+    "g": 20
+   },
+   "16": {
+    "p": 19,
+    "c": true,
+    "g": 20
+   },
+   "17": {
+    "p": 17,
+    "c": true,
+    "g": 17
+   },
+   "18": {
+    "p": 19,
+    "c": true,
+    "g": 18
+   },
+   "19": {
+    "p": 16,
+    "c": true,
+    "g": 20
+   },
+   "20": {
+    "p": 18,
+    "c": true,
+    "g": 22
+   },
+   "21": {
+    "p": 21,
+    "c": false,
+    "g": 16
+   },
+   "22": {
+    "p": 18,
+    "c": true,
+    "g": 22
+   },
+   "23": {
+    "p": 19,
+    "c": true,
+    "g": 22
+   }
+  },
+  "CAM": {
+   "20": {
+    "p": 20,
+    "c": true,
+    "g": 11
+   },
+   "21": {
+    "p": 16,
+    "c": true,
+    "g": 15
+   },
+   "22": {
+    "p": 16,
+    "c": true,
+    "g": 18
+   },
+   "23": {
+    "p": 15,
+    "c": true,
+    "g": 18
+   }
+  }
+ },
+ "teammates": [
+  {
+   "team": "Mercedes",
+   "a": "ANT",
+   "b": "RUS",
+   "races": 23,
+   "quali": [
+    13,
+    10
+   ],
+   "race": [
+    17,
+    6
+   ],
+   "points": [
+    442.0,
+    294.0
+   ]
+  },
+  {
+   "team": "Ferrari",
+   "a": "HAM",
+   "b": "LEC",
+   "races": 23,
+   "quali": [
+    10,
+    13
+   ],
+   "race": [
+    13,
+    10
+   ],
+   "points": [
+    283.0,
+    262.0
+   ]
+  },
+  {
+   "team": "Red Bull Racing",
+   "a": "VER",
+   "b": "HAD",
+   "races": 20,
+   "quali": [
+    13,
+    6
+   ],
+   "race": [
+    17,
+    3
+   ],
+   "points": [
+    341.0,
+    130.0
+   ]
+  },
+  {
+   "team": "McLaren",
+   "a": "NOR",
+   "b": "PIA",
+   "races": 21,
+   "quali": [
+    15,
+    6
+   ],
+   "race": [
+    12,
+    9
+   ],
+   "points": [
+    284.0,
+    200.0
+   ]
+  },
+  {
+   "team": "Racing Bulls",
+   "a": "LAW",
+   "b": "LIN",
+   "races": 19,
+   "quali": [
+    10,
+    9
+   ],
+   "race": [
+    15,
+    4
+   ],
+   "points": [
+    91.0,
+    38.0
+   ]
+  },
+  {
+   "team": "Alpine",
+   "a": "GAS",
+   "b": "COL",
+   "races": 23,
+   "quali": [
+    18,
+    5
+   ],
+   "race": [
+    13,
+    10
+   ],
+   "points": [
+    54.0,
+    35.0
+   ]
+  },
+  {
+   "team": "Haas F1 Team",
+   "a": "BEA",
+   "b": "OCO",
+   "races": 18,
+   "quali": [
+    13,
+    4
+   ],
+   "race": [
+    10,
+    8
+   ],
+   "points": [
+    24.0,
+    7.0
+   ]
+  },
+  {
+   "team": "Audi",
+   "a": "BOR",
+   "b": "HUL",
+   "races": 21,
+   "quali": [
+    9,
+    12
+   ],
+   "race": [
+    9,
+    12
+   ],
+   "points": [
+    15.0,
+    14.0
+   ]
+  },
+  {
+   "team": "Williams",
+   "a": "SAI",
+   "b": "ALB",
+   "races": 21,
+   "quali": [
+    16,
+    4
+   ],
+   "race": [
+    12,
+    9
+   ],
+   "points": [
+    11.0,
+    5.0
+   ]
+  },
+  {
+   "team": "Aston Martin",
+   "a": "ALO",
+   "b": "STR",
+   "races": 23,
+   "quali": [
+    19,
+    2
+   ],
+   "race": [
+    16,
+    7
+   ],
+   "points": [
+    7.0,
+    0.0
+   ]
+  },
+  {
+   "team": "Cadillac",
+   "a": "PER",
+   "b": "BOT",
+   "races": 22,
+   "quali": [
+    12,
+    10
+   ],
+   "race": [
+    17,
+    5
+   ],
+   "points": [
+    0.0,
+    0.0
+   ]
+  }
+ ],
+ "team_pace": {
+  "teams": [
+   "Mercedes",
+   "Ferrari",
+   "Red Bull Racing",
+   "McLaren",
+   "Alpine",
+   "Racing Bulls",
+   "Audi",
+   "Haas F1 Team",
+   "Williams",
+   "Aston Martin",
+   "Cadillac"
+  ],
+  "avg": {
+   "Williams": 2.62,
+   "Aston Martin": 3.86,
+   "Mercedes": 0.177,
+   "Haas F1 Team": 2.339,
+   "Audi": 2.05,
+   "Cadillac": 4.028,
+   "Alpine": 1.794,
+   "Ferrari": 0.338,
+   "Racing Bulls": 1.861,
+   "McLaren": 0.646,
+   "Red Bull Racing": 0.533
+  },
+  "cells": {
+   "Mercedes": {
+    "1": 0.0,
+    "2": 0.0,
+    "3": 0.0,
+    "4": 0.0,
+    "5": 0.0,
+    "6": 0.0,
+    "7": 0.873,
+    "8": 0.0,
+    "9": 0.238,
+    "10": 0.0,
+    "11": 0.542,
+    "12": 0.0,
+    "13": 0.0,
+    "14": 0.152,
+    "15": 0.0,
+    "16": 0.42,
+    "17": 0.353,
+    "18": 0.0,
+    "19": 0.514,
+    "20": 0.768,
+    "21": 0.212,
+    "22": 0.0,
+    "23": 0.0
+   },
+   "Ferrari": {
+    "1": 0.181,
+    "2": 0.442,
+    "3": 0.376,
+    "4": 0.519,
+    "5": 0.481,
+    "6": 0.473,
+    "7": 0.0,
+    "8": 0.342,
+    "9": 0.0,
+    "10": 0.225,
+    "11": 0.292,
+    "12": 0.054,
+    "13": 0.964,
+    "14": 0.219,
+    "15": 0.42,
+    "16": 0.594,
+    "17": 0.0,
+    "18": 0.331,
+    "19": 0.046,
+    "20": 0.972,
+    "21": 0.275,
+    "22": 0.23,
+    "23": 0.343
+   },
+   "Red Bull Racing": {
+    "1": 0.623,
+    "2": 1.358,
+    "3": 1.146,
+    "4": 1.186,
+    "5": 0.531,
+    "6": 1.622,
+    "7": 0.86,
+    "8": 0.19,
+    "9": 0.372,
+    "10": 0.273,
+    "11": 0.683,
+    "12": 1.355,
+    "13": 0.282,
+    "14": 0.12,
+    "15": 0.234,
+    "16": 0.0,
+    "17": 0.114,
+    "18": 0.262,
+    "19": 0.0,
+    "20": 0.648,
+    "21": 0.052,
+    "22": 0.258,
+    "23": 0.099
+   },
+   "McLaren": {
+    "1": 0.623,
+    "3": 0.248,
+    "4": 0.168,
+    "5": 1.742,
+    "6": 2.065,
+    "7": 1.114,
+    "8": 0.357,
+    "9": 0.955,
+    "10": 0.731,
+    "11": 0.0,
+    "12": 0.161,
+    "13": 1.014,
+    "14": 0.0,
+    "15": 0.47,
+    "16": 1.766,
+    "17": 0.72,
+    "18": 0.218,
+    "19": 0.681,
+    "20": 0.0,
+    "21": 0.0,
+    "22": 0.443,
+    "23": 0.726
+   },
+   "Alpine": {
+    "1": 2.632,
+    "2": 1.221,
+    "3": 1.134,
+    "4": 1.548,
+    "5": 1.926,
+    "6": 2.269,
+    "7": 3.503,
+    "8": 1.857,
+    "9": 1.938,
+    "10": 1.762,
+    "11": 2.489,
+    "12": 2.776,
+    "13": 0.947,
+    "14": 1.383,
+    "15": 1.102,
+    "16": 1.855,
+    "17": 2.049,
+    "18": 1.198,
+    "19": 1.616,
+    "20": 1.812,
+    "21": 0.531,
+    "22": 2.282,
+    "23": 1.439
+   },
+   "Racing Bulls": {
+    "1": 2.223,
+    "2": 1.701,
+    "3": 1.562,
+    "4": 2.852,
+    "5": 2.481,
+    "6": 2.679,
+    "7": 3.506,
+    "8": 1.75,
+    "9": 1.93,
+    "10": 1.073,
+    "11": 2.145,
+    "12": 2.405,
+    "13": 1.54,
+    "14": 1.977,
+    "15": 1.458,
+    "16": 2.099,
+    "17": 1.229,
+    "18": 1.329,
+    "19": 1.397,
+    "20": 1.226,
+    "21": 0.605,
+    "22": 1.852,
+    "23": 1.779
+   },
+   "Audi": {
+    "1": 2.02,
+    "2": 2.055,
+    "3": 2.341,
+    "4": 2.566,
+    "5": 2.397,
+    "6": 3.202,
+    "7": 3.415,
+    "8": 1.834,
+    "9": 1.957,
+    "10": 1.217,
+    "11": 2.247,
+    "12": 2.313,
+    "13": 1.467,
+    "14": 1.695,
+    "15": 1.839,
+    "16": 2.406,
+    "17": 1.178,
+    "18": 2.018,
+    "19": 2.01,
+    "20": 1.969,
+    "21": 0.849,
+    "22": 2.264,
+    "23": 1.893
+   },
+   "Haas F1 Team": {
+    "1": 1.939,
+    "2": 1.13,
+    "3": 1.524,
+    "4": 2.274,
+    "5": 2.403,
+    "6": 3.557,
+    "7": 4.029,
+    "8": 2.53,
+    "9": 2.861,
+    "10": 1.984,
+    "11": 3.362,
+    "12": 3.424,
+    "13": 2.178,
+    "14": 2.089,
+    "15": 1.454,
+    "16": 1.901,
+    "17": 2.005,
+    "18": 2.135,
+    "19": 2.136,
+    "20": 3.622,
+    "21": 1.48,
+    "22": 1.99,
+    "23": 1.796
+   },
+   "Williams": {
+    "1": 2.791,
+    "2": 2.387,
+    "3": 2.834,
+    "4": 1.861,
+    "5": 2.015,
+    "6": 3.242,
+    "7": 3.896,
+    "8": 3.408,
+    "9": 2.764,
+    "10": 2.073,
+    "11": 3.763,
+    "12": 3.816,
+    "13": 1.508,
+    "14": 3.563,
+    "15": 1.737,
+    "16": 2.602,
+    "17": 2.674,
+    "18": 2.338,
+    "19": 2.204,
+    "20": 3.248,
+    "21": 0.419,
+    "22": 2.982,
+    "23": 2.125
+   },
+   "Aston Martin": {
+    "1": 5.299,
+    "2": 4.096,
+    "3": 4.717,
+    "4": 3.548,
+    "5": 6.36,
+    "6": 3.478,
+    "7": 6.015,
+    "8": 4.837,
+    "9": 5.274,
+    "10": 5.376,
+    "11": 2.815,
+    "12": 3.377,
+    "13": 4.016,
+    "14": 2.988,
+    "15": 4.439,
+    "16": 2.006,
+    "17": 2.867,
+    "18": 2.329,
+    "20": 2.859,
+    "21": 2.298,
+    "22": 3.984,
+    "23": 1.938
+   },
+   "Cadillac": {
+    "1": 5.515,
+    "2": 3.533,
+    "3": 3.301,
+    "4": 4.206,
+    "5": 3.943,
+    "6": 3.926,
+    "7": 5.271,
+    "9": 3.371,
+    "10": 4.321,
+    "11": 5.294,
+    "12": 4.649,
+    "13": 3.751,
+    "14": 5.782,
+    "15": 2.186,
+    "16": 3.814,
+    "17": 3.549,
+    "18": 3.868,
+    "19": 2.567,
+    "20": 4.508,
+    "21": 2.444,
+    "22": 5.047,
+    "23": 3.777
+   }
+  }
+ },
+ "records": {
+  "biggest_margin": {
+   "value": 31.476,
+   "race": "2026-qatar",
+   "driver": "ANT",
+   "other": "RUS"
+  },
+  "closest_finish": {
+   "value": 0.196,
+   "race": "2026-azerbaijan",
+   "driver": "RUS",
+   "other": "VER"
+  },
+  "most_gained": {
+   "value": 19,
+   "driver": "VER",
+   "race": "2026-sao-paulo",
+   "grid": 21,
+   "pos": 2
+  },
+  "win_from_furthest": {
+   "value": 19,
+   "driver": "ANT",
+   "race": "2026-italy"
+  },
+  "pole_conversion": {
+   "value": 14,
+   "of": 23
+  }
+ },
+ "progression": [
+  {
+   "round": 1,
+   "points": {
+    "RUS": 25.0,
+    "ANT": 18.0,
+    "LEC": 15.0,
+    "HAM": 12.0,
+    "NOR": 10.0,
+    "VER": 8.0,
+    "BEA": 6.0,
+    "LIN": 4.0,
+    "BOR": 2.0,
+    "GAS": 1.0,
+    "OCO": 0.0,
+    "ALB": 0.0,
+    "LAW": 0.0,
+    "COL": 0.0,
+    "SAI": 0.0,
+    "PER": 0.0,
+    "HAD": 0.0,
+    "PIA": 0.0,
+    "HUL": 0.0,
+    "ALO": 0.0,
+    "BOT": 0.0,
+    "STR": 0.0
+   }
+  },
+  {
+   "round": 2,
+   "points": {
+    "RUS": 51.0,
+    "ANT": 47.0,
+    "LEC": 34.0,
+    "HAM": 33.0,
+    "BEA": 17.0,
+    "NOR": 15.0,
+    "GAS": 9.0,
+    "VER": 8.0,
+    "LAW": 8.0,
+    "LIN": 4.0,
+    "HAD": 4.0,
+    "PIA": 3.0,
+    "SAI": 2.0,
+    "BOR": 2.0,
+    "COL": 1.0,
+    "OCO": 0.0,
+    "HUL": 0.0,
+    "ALB": 0.0,
+    "BOT": 0.0,
+    "PER": 0.0,
+    "ALO": 0.0,
+    "STR": 0.0
+   }
+  },
+  {
+   "round": 3,
+   "points": {
+    "ANT": 72.0,
+    "RUS": 63.0,
+    "LEC": 49.0,
+    "HAM": 41.0,
+    "NOR": 25.0,
+    "PIA": 21.0,
+    "BEA": 17.0,
+    "GAS": 15.0,
+    "VER": 12.0,
+    "LAW": 10.0,
+    "LIN": 4.0,
+    "HAD": 4.0,
+    "BOR": 2.0,
+    "SAI": 2.0,
+    "OCO": 1.0,
+    "COL": 1.0,
+    "HUL": 0.0,
+    "ALB": 0.0,
+    "BOT": 0.0,
+    "PER": 0.0,
+    "ALO": 0.0,
+    "STR": 0.0
+   }
+  },
+  {
+   "round": 4,
+   "points": {
+    "ANT": 100.0,
+    "RUS": 80.0,
+    "LEC": 59.0,
+    "NOR": 51.0,
+    "HAM": 51.0,
+    "PIA": 43.0,
+    "VER": 26.0,
+    "BEA": 17.0,
+    "GAS": 16.0,
+    "LAW": 10.0,
+    "COL": 7.0,
+    "LIN": 4.0,
+    "HAD": 4.0,
+    "SAI": 4.0,
+    "BOR": 2.0,
+    "OCO": 1.0,
+    "ALB": 1.0,
+    "HUL": 0.0,
+    "BOT": 0.0,
+    "PER": 0.0,
+    "ALO": 0.0,
+    "STR": 0.0
+   }
+  },
+  {
+   "round": 5,
+   "points": {
+    "ANT": 131.0,
+    "RUS": 88.0,
+    "LEC": 75.0,
+    "HAM": 72.0,
+    "NOR": 58.0,
+    "PIA": 48.0,
+    "VER": 43.0,
+    "GAS": 20.0,
+    "BEA": 18.0,
+    "LAW": 16.0,
+    "COL": 15.0,
+    "HAD": 14.0,
+    "SAI": 6.0,
+    "LIN": 5.0,
+    "BOR": 2.0,
+    "OCO": 1.0,
+    "ALB": 1.0,
+    "HUL": 0.0,
+    "BOT": 0.0,
+    "PER": 0.0,
+    "STR": 0.0,
+    "ALO": 0.0
+   }
+  },
+  {
+   "round": 6,
+   "points": {
+    "ANT": 156.0,
+    "HAM": 90.0,
+    "RUS": 88.0,
+    "LEC": 75.0,
+    "PIA": 60.0,
+    "NOR": 58.0,
+    "VER": 43.0,
+    "HAD": 29.0,
+    "LAW": 26.0,
+    "GAS": 26.0,
+    "BEA": 18.0,
+    "COL": 15.0,
+    "LIN": 13.0,
+    "SAI": 6.0,
+    "ALB": 5.0,
+    "OCO": 3.0,
+    "BOR": 2.0,
+    "ALO": 1.0,
+    "HUL": 0.0,
+    "BOT": 0.0,
+    "PER": 0.0,
+    "STR": 0.0
+   }
+  },
+  {
+   "round": 7,
+   "points": {
+    "ANT": 156.0,
+    "HAM": 115.0,
+    "RUS": 106.0,
+    "LEC": 75.0,
+    "NOR": 73.0,
+    "PIA": 70.0,
+    "VER": 55.0,
+    "HAD": 37.0,
+    "GAS": 32.0,
+    "LAW": 30.0,
+    "BEA": 18.0,
+    "COL": 16.0,
+    "LIN": 15.0,
+    "SAI": 6.0,
+    "ALB": 5.0,
+    "OCO": 3.0,
+    "BOR": 2.0,
+    "ALO": 1.0,
+    "HUL": 0.0,
+    "BOT": 0.0,
+    "PER": 0.0,
+    "STR": 0.0
+   }
+  },
+  {
+   "round": 8,
+   "points": {
+    "ANT": 171.0,
+    "RUS": 131.0,
+    "HAM": 125.0,
+    "PIA": 82.0,
+    "NOR": 79.0,
+    "LEC": 79.0,
+    "VER": 73.0,
+    "HAD": 45.0,
+    "LAW": 32.0,
+    "GAS": 32.0,
+    "BEA": 18.0,
+    "COL": 16.0,
+    "LIN": 16.0,
+    "SAI": 6.0,
+    "ALB": 5.0,
+    "OCO": 3.0,
+    "BOR": 2.0,
+    "ALO": 1.0,
+    "HUL": 0.0,
+    "BOT": 0.0,
+    "PER": 0.0,
+    "STR": 0.0
+   }
+  },
+  {
+   "round": 9,
+   "points": {
+    "ANT": 179.0,
+    "RUS": 154.0,
+    "HAM": 147.0,
+    "LEC": 108.0,
+    "NOR": 97.0,
+    "PIA": 84.0,
+    "VER": 76.0,
+    "HAD": 55.0,
+    "LAW": 41.0,
+    "GAS": 33.0,
+    "LIN": 22.0,
+    "BEA": 18.0,
+    "COL": 18.0,
+    "BOR": 6.0,
+    "SAI": 6.0,
+    "ALB": 5.0,
+    "OCO": 3.0,
+    "ALO": 1.0,
+    "HUL": 0.0,
+    "BOT": 0.0,
+    "PER": 0.0,
+    "STR": 0.0
+   }
+  },
+  {
+   "round": 10,
+   "points": {
+    "ANT": 204.0,
+    "HAM": 159.0,
+    "RUS": 154.0,
+    "LEC": 126.0,
+    "NOR": 103.0,
+    "PIA": 94.0,
+    "VER": 91.0,
+    "HAD": 63.0,
+    "LAW": 41.0,
+    "GAS": 33.0,
+    "LIN": 24.0,
+    "COL": 19.0,
+    "BEA": 18.0,
+    "BOR": 10.0,
+    "SAI": 6.0,
+    "ALB": 5.0,
+    "OCO": 3.0,
+    "ALO": 1.0,
+    "HUL": 0.0,
+    "BOT": 0.0,
+    "PER": 0.0,
+    "STR": 0.0
+   }
+  },
+  {
+   "round": 11,
+   "points": {
+    "ANT": 219.0,
+    "HAM": 169.0,
+    "RUS": 160.0,
+    "LEC": 138.0,
+    "NOR": 128.0,
+    "VER": 109.0,
+    "PIA": 94.0,
+    "HAD": 71.0,
+    "LAW": 45.0,
+    "GAS": 33.0,
+    "LIN": 25.0,
+    "COL": 19.0,
+    "BEA": 18.0,
+    "BOR": 10.0,
+    "SAI": 6.0,
+    "ALB": 5.0,
+    "OCO": 3.0,
+    "HUL": 2.0,
+    "ALO": 1.0,
+    "STR": 0.0,
+    "BOT": 0.0,
+    "PER": 0.0
+   }
+  },
+  {
+   "round": 12,
+   "points": {
+    "ANT": 242.0,
+    "RUS": 183.0,
+    "HAM": 183.0,
+    "NOR": 159.0,
+    "LEC": 155.0,
+    "VER": 112.0,
+    "PIA": 106.0,
+    "HAD": 71.0,
+    "LAW": 51.0,
+    "GAS": 35.0,
+    "LIN": 25.0,
+    "COL": 19.0,
+    "BEA": 18.0,
+    "BOR": 10.0,
+    "HUL": 6.0,
+    "SAI": 6.0,
+    "ALB": 5.0,
+    "OCO": 3.0,
+    "ALO": 3.0,
+    "TSU": 0.0,
+    "STR": 0.0,
+    "BOT": 0.0,
+    "PER": 0.0
+   }
+  },
+  {
+   "round": 13,
+   "points": {
+    "ANT": 267.0,
+    "RUS": 201.0,
+    "HAM": 191.0,
+    "NOR": 171.0,
+    "LEC": 155.0,
+    "VER": 127.0,
+    "PIA": 116.0,
+    "HAD": 71.0,
+    "LAW": 51.0,
+    "GAS": 41.0,
+    "LIN": 29.0,
+    "COL": 21.0,
+    "BEA": 18.0,
+    "BOR": 10.0,
+    "HUL": 6.0,
+    "SAI": 6.0,
+    "ALB": 5.0,
+    "OCO": 3.0,
+    "ALO": 3.0,
+    "TSU": 1.0,
+    "STR": 0.0,
+    "BOT": 0.0,
+    "PER": 0.0
+   }
+  },
+  {
+   "round": 14,
+   "points": {
+    "ANT": 292.0,
+    "RUS": 211.0,
+    "HAM": 191.0,
+    "NOR": 186.0,
+    "LEC": 167.0,
+    "VER": 145.0,
+    "PIA": 120.0,
+    "HAD": 71.0,
+    "LAW": 59.0,
+    "GAS": 41.0,
+    "LIN": 31.0,
+    "COL": 27.0,
+    "BEA": 18.0,
+    "BOR": 10.0,
+    "HUL": 7.0,
+    "SAI": 6.0,
+    "ALB": 5.0,
+    "OCO": 3.0,
+    "ALO": 3.0,
+    "TSU": 1.0,
+    "STR": 0.0,
+    "BOT": 0.0,
+    "PER": 0.0
+   }
+  },
+  {
+   "round": 15,
+   "points": {
+    "ANT": 302.0,
+    "RUS": 236.0,
+    "HAM": 199.0,
+    "NOR": 186.0,
+    "LEC": 179.0,
+    "VER": 163.0,
+    "PIA": 120.0,
+    "HAD": 86.0,
+    "LAW": 59.0,
+    "GAS": 41.0,
+    "LIN": 37.0,
+    "COL": 27.0,
+    "BEA": 20.0,
+    "BOR": 10.0,
+    "HUL": 7.0,
+    "OCO": 7.0,
+    "SAI": 7.0,
+    "ALB": 5.0,
+    "ALO": 3.0,
+    "TSU": 1.0,
+    "STR": 0.0,
+    "BOT": 0.0,
+    "PER": 0.0
+   }
+  },
+  {
+   "round": 16,
+   "points": {
+    "ANT": 320.0,
+    "RUS": 236.0,
+    "HAM": 214.0,
+    "LEC": 191.0,
+    "NOR": 188.0,
+    "VER": 188.0,
+    "PIA": 128.0,
+    "HAD": 96.0,
+    "LAW": 65.0,
+    "GAS": 41.0,
+    "LIN": 38.0,
+    "COL": 27.0,
+    "BEA": 20.0,
+    "BOR": 10.0,
+    "HUL": 7.0,
+    "OCO": 7.0,
+    "ALO": 7.0,
+    "SAI": 7.0,
+    "ALB": 5.0,
+    "TSU": 1.0,
+    "STR": 0.0,
+    "BOT": 0.0,
+    "PER": 0.0
+   }
+  },
+  {
+   "round": 17,
+   "points": {
+    "ANT": 340.0,
+    "RUS": 238.0,
+    "HAM": 229.0,
+    "VER": 221.0,
+    "LEC": 215.0,
+    "NOR": 201.0,
+    "PIA": 138.0,
+    "HAD": 97.0,
+    "LAW": 75.0,
+    "GAS": 41.0,
+    "LIN": 38.0,
+    "COL": 27.0,
+    "BEA": 23.0,
+    "HUL": 13.0,
+    "BOR": 10.0,
+    "OCO": 7.0,
+    "ALO": 7.0,
+    "SAI": 7.0,
+    "ALB": 5.0,
+    "TSU": 1.0,
+    "STR": 0.0,
+    "BOT": 0.0,
+    "PER": 0.0
+   }
+  },
+  {
+   "round": 18,
+   "points": {
+    "ANT": 365.0,
+    "RUS": 242.0,
+    "HAM": 241.0,
+    "VER": 236.0,
+    "LEC": 233.0,
+    "NOR": 211.0,
+    "PIA": 144.0,
+    "HAD": 105.0,
+    "LAW": 77.0,
+    "GAS": 42.0,
+    "LIN": 38.0,
+    "COL": 27.0,
+    "BEA": 23.0,
+    "HUL": 13.0,
+    "BOR": 10.0,
+    "OCO": 7.0,
+    "ALO": 7.0,
+    "SAI": 7.0,
+    "ALB": 5.0,
+    "TSU": 1.0,
+    "STR": 0.0,
+    "BOT": 0.0,
+    "PER": 0.0
+   }
+  },
+  {
+   "round": 19,
+   "points": {
+    "ANT": 380.0,
+    "VER": 261.0,
+    "HAM": 259.0,
+    "RUS": 250.0,
+    "LEC": 245.0,
+    "NOR": 221.0,
+    "PIA": 144.0,
+    "HAD": 107.0,
+    "LAW": 83.0,
+    "GAS": 42.0,
+    "LIN": 38.0,
+    "COL": 27.0,
+    "BEA": 23.0,
+    "BOR": 14.0,
+    "HUL": 13.0,
+    "OCO": 7.0,
+    "ALO": 7.0,
+    "SAI": 7.0,
+    "ALB": 5.0,
+    "TSU": 1.0,
+    "HIR": 1.0,
+    "STR": 0.0,
+    "BOT": 0.0,
+    "PER": 0.0
+   }
+  },
+  {
+   "round": 20,
+   "points": {
+    "ANT": 390.0,
+    "VER": 279.0,
+    "RUS": 262.0,
+    "HAM": 261.0,
+    "LEC": 249.0,
+    "NOR": 246.0,
+    "PIA": 152.0,
+    "HAD": 122.0,
+    "LAW": 89.0,
+    "GAS": 42.0,
+    "LIN": 38.0,
+    "COL": 27.0,
+    "BEA": 23.0,
+    "BOR": 14.0,
+    "HUL": 14.0,
+    "OCO": 7.0,
+    "ALO": 7.0,
+    "SAI": 7.0,
+    "ALB": 5.0,
+    "TSU": 1.0,
+    "HIR": 1.0,
+    "STR": 0.0,
+    "BOT": 0.0,
+    "PER": 0.0,
+    "CAM": 0.0
+   }
+  },
+  {
+   "round": 21,
+   "points": {
+    "ANT": 402.0,
+    "VER": 304.0,
+    "HAM": 267.0,
+    "RUS": 264.0,
+    "NOR": 264.0,
+    "LEC": 250.0,
+    "PIA": 167.0,
+    "HAD": 122.0,
+    "LAW": 89.0,
+    "GAS": 52.0,
+    "LIN": 38.0,
+    "COL": 35.0,
+    "BEA": 23.0,
+    "BOR": 14.0,
+    "HUL": 14.0,
+    "SAI": 11.0,
+    "OCO": 7.0,
+    "ALO": 7.0,
+    "ALB": 5.0,
+    "TSU": 1.0,
+    "HIR": 1.0,
+    "STR": 0.0,
+    "BOT": 0.0,
+    "PER": 0.0,
+    "CAM": 0.0
+   }
+  },
+  {
+   "round": 22,
+   "points": {
+    "ANT": 427.0,
+    "VER": 316.0,
+    "RUS": 282.0,
+    "HAM": 275.0,
+    "NOR": 274.0,
+    "LEC": 256.0,
+    "PIA": 182.0,
+    "HAD": 126.0,
+    "LAW": 91.0,
+    "GAS": 52.0,
+    "LIN": 38.0,
+    "COL": 35.0,
+    "BEA": 23.0,
+    "BOR": 15.0,
+    "HUL": 14.0,
+    "SAI": 11.0,
+    "OCO": 7.0,
+    "ALO": 7.0,
+    "ALB": 5.0,
+    "TSU": 1.0,
+    "HIR": 1.0,
+    "STR": 0.0,
+    "BOT": 0.0,
+    "PER": 0.0,
+    "CAM": 0.0
+   }
+  },
+  {
+   "round": 23,
+   "points": {
+    "ANT": 442.0,
+    "VER": 341.0,
+    "RUS": 294.0,
+    "NOR": 284.0,
+    "HAM": 283.0,
+    "LEC": 262.0,
+    "PIA": 200.0,
+    "HAD": 130.0,
+    "LAW": 91.0,
+    "GAS": 54.0,
+    "LIN": 38.0,
+    "COL": 35.0,
+    "BEA": 24.0,
+    "BOR": 15.0,
+    "HUL": 14.0,
+    "SAI": 11.0,
+    "OCO": 7.0,
+    "ALO": 7.0,
+    "ALB": 5.0,
+    "TSU": 1.0,
+    "HIR": 1.0,
+    "STR": 0.0,
+    "BOT": 0.0,
+    "PER": 0.0,
+    "CAM": 0.0
+   }
+  }
+ ]
+}

@@ -19,6 +19,7 @@ export async function GET({ fetch }) {
 		'/how',
 		'/about',
 		'/standings',
+		'/season/2026',
 		...races.flatMap((r) => [`/race/${r.id}`, `/race/${r.id}/energy`, `/race/${r.id}/telemetry`, `/race/${r.id}/replay`, `/race/${r.id}/compare`, `/race/${r.id}/broadcast`]),
 		...classics.flatMap((r) => [`/race/${r.id}`, `/race/${r.id}/replay`]),
 	];
